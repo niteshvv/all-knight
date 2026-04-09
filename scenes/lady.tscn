@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://c3ymrhrwmrx6c"]
+
+[ext_resource type="Texture2D" uid="uid://bc4vou0ia6gdg" path="res://assets/sprites/camelot_ [version 1.0]/ladyOfTheLake_.png" id="1_xy43q"]
+[ext_resource type="PackedScene" uid="uid://dkr6hq7sie10u" path="res://scenes/interactable.tscn" id="2_funkb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mhwf8"]
+atlas = ExtResource("1_xy43q")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_abbc4"]
+atlas = ExtResource("1_xy43q")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u02lc"]
+atlas = ExtResource("1_xy43q")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_er04f"]
+atlas = ExtResource("1_xy43q")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ggeg1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mhwf8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_abbc4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u02lc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_er04f")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yue0j"]
+radius = 5.0
+
+[node name="Lady" type="Area2D" unique_id=353091174]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=951695937]
+sprite_frames = SubResource("SpriteFrames_ggeg1")
+autoplay = "default"
+frame = 2
+frame_progress = 0.40468085
+
+[node name="Interactable" parent="." unique_id=1542258156 instance=ExtResource("2_funkb")]
+position = Vector2(0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=241349136]
+position = Vector2(0, 6)
+shape = SubResource("CircleShape2D_yue0j")
+disabled = true
