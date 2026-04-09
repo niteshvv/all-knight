@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://c3ymrhrwmrx6c"]
 
+[ext_resource type="Script" uid="uid://ddfawvhh4s125" path="res://scripts/lady.gd" id="1_funkb"]
 [ext_resource type="Texture2D" uid="uid://bc4vou0ia6gdg" path="res://assets/sprites/camelot_ [version 1.0]/ladyOfTheLake_.png" id="1_xy43q"]
 [ext_resource type="PackedScene" uid="uid://dkr6hq7sie10u" path="res://scenes/interactable.tscn" id="2_funkb"]
+[ext_resource type="FontFile" uid="uid://dmlunufd5e5ci" path="res://assets/fonts/diffusion/ttf/diffusion-bold.ttf" id="3_mhwf8"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mhwf8"]
 atlas = ExtResource("1_xy43q")
@@ -42,7 +44,12 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_yue0j"]
 radius = 5.0
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_abbc4"]
+bg_color = Color(18.892157, 18.892157, 18.892157, 0.70980394)
+border_blend = true
+
 [node name="Lady" type="Area2D" unique_id=353091174]
+script = ExtResource("1_funkb")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=951695937]
 sprite_frames = SubResource("SpriteFrames_ggeg1")
@@ -57,3 +64,18 @@ position = Vector2(0, 1)
 position = Vector2(0, 6)
 shape = SubResource("CircleShape2D_yue0j")
 disabled = true
+
+[node name="Label" type="Label" parent="." unique_id=681459845]
+visible = false
+offset_left = -17.0
+offset_top = -18.0
+offset_right = 17.0
+offset_bottom = -2.833334
+theme_override_colors/font_color = Color(0.06684141, 0.06684141, 0.06684141, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_mhwf8")
+theme_override_font_sizes/font_size = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_abbc4")
+text = "Ooh a knight! Welcome!"
+horizontal_alignment = 1
+autowrap_mode = 2
