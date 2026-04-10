@@ -18,6 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://c3ymrhrwmrx6c" path="res://scenes/lady.tscn" id="16_ca42v"]
 [ext_resource type="PackedScene" uid="uid://wr8l1h8ft48f" path="res://scenes/killzone.tscn" id="17_rysoc"]
 [ext_resource type="PackedScene" uid="uid://dxyo4aj6xf7qh" path="res://scenes/checkpoint.tscn" id="18_ssvqc"]
+[ext_resource type="PackedScene" uid="uid://cgticp2jfb3r5" path="res://scenes/slime.tscn" id="19_264po"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("9_vtaks")
@@ -2155,6 +2156,9 @@ position = Vector2(545, 131)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1796257528]
 position = Vector2(0, 48)
 shape = SubResource("WorldBoundaryShape2D_ssvqc")
+
+[node name="Slime" parent="." unique_id=126127974 instance=ExtResource("19_264po")]
+position = Vector2(1482, -124)
 
 [node name="Checkpoints" type="Node" parent="." unique_id=1294468864]
 
