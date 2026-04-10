@@ -2156,10 +2156,12 @@ position = Vector2(545, 131)
 position = Vector2(0, 48)
 shape = SubResource("WorldBoundaryShape2D_ssvqc")
 
-[node name="Checkpoint" parent="." unique_id=489931557 instance=ExtResource("18_ssvqc")]
+[node name="Checkpoints" type="Node" parent="." unique_id=1294468864]
+
+[node name="Checkpoint" parent="Checkpoints" unique_id=489931557 instance=ExtResource("18_ssvqc")]
 position = Vector2(680.00006, -206.99998)
 scale = Vector2(6.4910355, 6.447927)
 
-[node name="Checkpoint2" parent="." unique_id=2112546805 instance=ExtResource("18_ssvqc")]
+[node name="Checkpoint2" parent="Checkpoints" unique_id=2112546805 instance=ExtResource("18_ssvqc")]
 position = Vector2(1127, -190)
 scale = Vector2(6.4910355, 6.447927)
