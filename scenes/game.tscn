@@ -2132,7 +2132,7 @@ offset_bottom = -168.0
 theme_override_colors/font_color = Color(0.12941177, 0.2901961, 0.654902, 1)
 theme_override_fonts/font = ExtResource("12_dinhu")
 theme_override_font_sizes/font_size = 8
-text = "Press 'X' to use sword"
+text = "Press 'F' to use sword"
 horizontal_alignment = 1
 
 [node name="sorry_label" type="Label" parent="Label" unique_id=21237939]

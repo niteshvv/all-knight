@@ -1,5 +1,5 @@
 extends Area2D
-
+@onready var sorry_label: Label = $"../Label/sorry_label"
 @onready var timer: Timer = $Timer
 var player_body = null
 
@@ -9,7 +9,10 @@ func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("Player"):
 		body._dead()
 		player_body = body
-		emit_signal("killed_by_slime")
+		if get_parent().name == "Slime":
+			emit_signal("killed_by_slime")
+		elif sorry_label.visible == true:
+			sorry_label.visible = false;
 	Engine.time_scale = 0.3
 	timer.start()
 
