@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://lf7v5h3mv46h" path="res://scripts/player.gd" id="1_g2els"]
 [ext_resource type="Texture2D" uid="uid://bnla20dsg2w1m" path="res://assets/sprites/camelot_ [version 1.0]/mordred_.png" id="2_g2els"]
+[ext_resource type="Script" uid="uid://cbxhoxpr3l2g" path="res://scripts/sword_weapon.gd" id="3_dqkch"]
+[ext_resource type="Texture2D" uid="uid://cu3c1edhxv3kq" path="res://assets/sprites/camelot_ [version 1.0]/excalibur_.png" id="3_qhqgy"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_a8ls1"]
 atlas = ExtResource("2_g2els")
@@ -160,6 +162,119 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_tuyoq"]
 radius = 5.0
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_60mlk"]
+atlas = ExtResource("3_qhqgy")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i4ail"]
+atlas = ExtResource("3_qhqgy")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a38lo"]
+atlas = ExtResource("3_qhqgy")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ni07"]
+atlas = ExtResource("3_qhqgy")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l71n6"]
+atlas = ExtResource("3_qhqgy")
+region = Rect2(96, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i4ail"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_60mlk")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i4ail")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a38lo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4ni07")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l71n6")
+}],
+"loop": true,
+"name": &"slash_right",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_a38lo"]
+radius = 2.0
+height = 12.0
+
+[sub_resource type="Animation" id="Animation_dqkch"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.5707964]
+}
+
+[sub_resource type="Animation" id="Animation_qlg0r"]
+resource_name = "slash_right"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0, 3]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.5707964]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_tuyoq"]
+_data = {
+&"RESET": SubResource("Animation_dqkch"),
+&"slash_right": SubResource("Animation_qlg0r")
+}
+
 [node name="Player" type="CharacterBody2D" unique_id=1775269958 groups=["Player"]]
 collision_layer = 2
 script = ExtResource("1_g2els")
@@ -173,3 +288,23 @@ flip_h = true
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=939421241]
 position = Vector2(0, 6)
 shape = SubResource("CircleShape2D_tuyoq")
+
+[node name="SwordWeapon" type="Node2D" parent="." unique_id=1588722280]
+position = Vector2(11, 6)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="SwordWeapon" unique_id=680489628]
+visible = false
+rotation = 1.5707964
+sprite_frames = SubResource("SpriteFrames_i4ail")
+animation = &"slash_right"
+offset = Vector2(0, -6.32)
+script = ExtResource("3_dqkch")
+
+[node name="Area2D" type="Area2D" parent="SwordWeapon/AnimatedSprite2D" unique_id=2111088796]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SwordWeapon/AnimatedSprite2D/Area2D" unique_id=534504825]
+position = Vector2(0, -10)
+shape = SubResource("CapsuleShape2D_a38lo")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="SwordWeapon/AnimatedSprite2D" unique_id=1534059810]
+libraries/ = SubResource("AnimationLibrary_tuyoq")
