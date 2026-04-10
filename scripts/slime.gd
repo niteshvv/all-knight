@@ -2,6 +2,7 @@ extends Node2D
 
 const SPEED = 60
 var direction = 1
+var kill_count = 0
 @onready var raycast_right: RayCast2D = $RayCast2DRight
 @onready var raycast_left: RayCast2D = $RayCast2DLeft
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
@@ -25,5 +26,8 @@ func _process(delta: float) -> void:
 		animated_sprite.flip_h = false
 		
 func _on_kill():
+	kill_count += 1
 	lol_label.text = "lol, you don't have a sword yet"
 	sorry_label.visible = true
+	if kill_count > 1:
+		sorry_label.text = "That one's not on me.\nBye bye life"
