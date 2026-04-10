@@ -7,6 +7,7 @@ signal killed_by_slime
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("Player"):
+		body._dead()
 		player_body = body
 		emit_signal("killed_by_slime")
 	Engine.time_scale = 0.3
@@ -19,3 +20,4 @@ func _on_timer_timeout() -> void:
 func killPlayer(player: Node2D):
 	if GlobalScript.checkpoint_pos != Vector2(-999,-999):
 		player.position = GlobalScript.checkpoint_pos
+		player._is_alive()
