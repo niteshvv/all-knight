@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://c5gvi23x8hh44"]
+
+[ext_resource type="Texture2D" uid="uid://cu3c1edhxv3kq" path="res://assets/sprites/camelot_ [version 1.0]/excalibur_.png" id="1_ycbs3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n355p"]
+atlas = ExtResource("1_ycbs3")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s4ec8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n355p")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k5whp"]
+size = Vector2(8, 20)
+
+[node name="Sword" type="Area2D" unique_id=2036811593]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1757591548]
+sprite_frames = SubResource("SpriteFrames_s4ec8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=620125126]
+shape = SubResource("RectangleShape2D_k5whp")
