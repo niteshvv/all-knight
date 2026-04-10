@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://c3ymrhrwmrx6c"]
+[gd_scene format=3 uid="uid://ibn3t5n3l4ys"]
 
 [ext_resource type="Script" uid="uid://ddfawvhh4s125" path="res://scripts/lady.gd" id="1_funkb"]
 [ext_resource type="Texture2D" uid="uid://bc4vou0ia6gdg" path="res://assets/sprites/camelot_ [version 1.0]/ladyOfTheLake_.png" id="1_xy43q"]
@@ -54,8 +54,7 @@ script = ExtResource("1_funkb")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=951695937]
 sprite_frames = SubResource("SpriteFrames_ggeg1")
 autoplay = "default"
-frame = 2
-frame_progress = 0.40468085
+frame_progress = 0.5104272
 
 [node name="Interactable" parent="." unique_id=1542258156 instance=ExtResource("2_funkb")]
 position = Vector2(0, 1)
@@ -67,15 +66,16 @@ disabled = true
 
 [node name="Label" type="Label" parent="." unique_id=681459845]
 visible = false
-offset_left = -17.0
-offset_top = -18.0
-offset_right = 17.0
-offset_bottom = -2.833334
+offset_left = -34.0
+offset_top = -21.0
+offset_right = 34.0
+offset_bottom = -5.833334
 theme_override_colors/font_color = Color(0.06684141, 0.06684141, 0.06684141, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_mhwf8")
 theme_override_font_sizes/font_size = 4
 theme_override_styles/normal = SubResource("StyleBoxFlat_abbc4")
-text = "Ooh a knight! Welcome!"
+text = "Ooh a knight! 
+Good luck on your adventure!"
 horizontal_alignment = 1
 autowrap_mode = 2

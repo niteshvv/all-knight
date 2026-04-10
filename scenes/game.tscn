@@ -15,10 +15,11 @@
 [ext_resource type="PackedScene" uid="uid://dq7fia3ohj3qi" path="res://scenes/platform.tscn" id="11_kvpfn"]
 [ext_resource type="FontFile" uid="uid://dlx6t7w6cytep" path="res://assets/fonts/PixelOperator8.ttf" id="12_dinhu"]
 [ext_resource type="Texture2D" uid="uid://qbdsqs1dm0u4" path="res://assets/sprites/fourSeasonsPlatformer_ [tileset, version 2.0]/objects_/items_.png" id="12_rysoc"]
-[ext_resource type="PackedScene" uid="uid://c3ymrhrwmrx6c" path="res://scenes/lady.tscn" id="16_ca42v"]
+[ext_resource type="PackedScene" path="res://scenes/lady.tscn" id="16_ca42v"]
 [ext_resource type="PackedScene" uid="uid://wr8l1h8ft48f" path="res://scenes/killzone.tscn" id="17_rysoc"]
 [ext_resource type="PackedScene" uid="uid://dxyo4aj6xf7qh" path="res://scenes/checkpoint.tscn" id="18_ssvqc"]
 [ext_resource type="PackedScene" uid="uid://cgticp2jfb3r5" path="res://scenes/slime.tscn" id="19_264po"]
+[ext_resource type="PackedScene" uid="uid://dthsfd2stp2ku" path="res://scenes/man.tscn" id="20_1kice"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("9_vtaks")
@@ -2173,3 +2174,6 @@ scale = Vector2(6.4910355, 6.447927)
 [node name="Checkpoint3" parent="Checkpoints" unique_id=655600384 instance=ExtResource("18_ssvqc")]
 position = Vector2(1670.9998, -238.99998)
 scale = Vector2(6.4910355, 6.447927)
+
+[node name="Man" parent="." unique_id=1246233440 instance=ExtResource("20_1kice")]
+position = Vector2(1927, -108)
