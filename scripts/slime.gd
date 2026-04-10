@@ -5,7 +5,12 @@ var direction = 1
 @onready var raycast_right: RayCast2D = $RayCast2DRight
 @onready var raycast_left: RayCast2D = $RayCast2DLeft
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
+@onready var lol_label: Label = $"../Label/lol_label"
+@onready var sorry_label: Label = $"../Label/sorry_label"
+@onready var killzone: Area2D = $Killzone
 
+func _ready() -> void:
+	killzone.killed_by_slime.connect(_on_kill)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -18,3 +23,7 @@ func _process(delta: float) -> void:
 	if raycast_left.is_colliding():
 		direction = 1
 		animated_sprite.flip_h = false
+		
+func _on_kill():
+	lol_label.text = "lol, you don't have a sword yet"
+	sorry_label.visible = true
