@@ -49,6 +49,7 @@ func _physics_process(delta: float) -> void:
 
 func _dead():
 	is_dead = true
+	animated_sprite.play("dead")
 
 func _is_alive():
 	is_dead = false
