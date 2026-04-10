@@ -6,7 +6,7 @@ var player_body = null
 signal killed_by_slime
 
 func _on_body_entered(body: Node2D) -> void:
-	if body.is_in_group("Player"):
+	if body.is_in_group("Player") && body._can_die():
 		body._dead()
 		player_body = body
 		if get_parent().name == "Slime":

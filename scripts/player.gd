@@ -6,6 +6,7 @@ const JUMP_VELOCITY = -300.0
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
 var is_dead = false
+var can_die = true
 
 func _physics_process(delta: float) -> void:
 	if is_dead:
@@ -49,7 +50,12 @@ func _physics_process(delta: float) -> void:
 
 func _dead():
 	is_dead = true
+	can_die = false
 	animated_sprite.play("dead")
 
 func _is_alive():
 	is_dead = false
+	can_die = true
+	
+func _can_die():
+	return can_die
