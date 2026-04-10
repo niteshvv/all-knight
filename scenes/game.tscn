@@ -16,6 +16,7 @@
 [ext_resource type="FontFile" uid="uid://dlx6t7w6cytep" path="res://assets/fonts/PixelOperator8.ttf" id="12_dinhu"]
 [ext_resource type="Texture2D" uid="uid://qbdsqs1dm0u4" path="res://assets/sprites/fourSeasonsPlatformer_ [tileset, version 2.0]/objects_/items_.png" id="12_rysoc"]
 [ext_resource type="PackedScene" uid="uid://c5gvi23x8hh44" path="res://scenes/sword.tscn" id="15_5newe"]
+[ext_resource type="PackedScene" uid="uid://hv7q63uhgy4o" path="res://scenes/king.tscn" id="16_37s47"]
 [ext_resource type="PackedScene" uid="uid://ibn3t5n3l4ys" path="res://scenes/lady.tscn" id="16_ca42v"]
 [ext_resource type="PackedScene" uid="uid://wr8l1h8ft48f" path="res://scenes/killzone.tscn" id="17_rysoc"]
 [ext_resource type="PackedScene" uid="uid://dxyo4aj6xf7qh" path="res://scenes/checkpoint.tscn" id="18_ssvqc"]
@@ -2137,6 +2138,28 @@ theme_override_font_sizes/font_size = 8
 text = "Oh yeah, and don't fall"
 horizontal_alignment = 1
 
+[node name="Label7" type="Label" parent="Label" unique_id=282878804]
+offset_left = 2058.0
+offset_top = -327.0
+offset_right = 2202.0
+offset_bottom = -304.0
+theme_override_colors/font_color = Color(0.12941177, 0.2901961, 0.654902, 1)
+theme_override_fonts/font = ExtResource("12_dinhu")
+theme_override_font_sizes/font_size = 8
+text = "Careful there..."
+horizontal_alignment = 1
+
+[node name="Label8" type="Label" parent="Label" unique_id=1494371125]
+offset_left = 2765.0
+offset_top = -282.0
+offset_right = 2909.0
+offset_bottom = -259.0
+theme_override_colors/font_color = Color(0.12941177, 0.2901961, 0.654902, 1)
+theme_override_fonts/font = ExtResource("12_dinhu")
+theme_override_font_sizes/font_size = 8
+text = "There's the sword"
+horizontal_alignment = 1
+
 [node name="lol_label" type="Label" parent="Label" unique_id=1728608939]
 offset_left = 1399.0
 offset_top = -191.0
@@ -2186,8 +2209,11 @@ scale = Vector2(6.4910355, 6.447927)
 
 [node name="NPC" type="Node" parent="." unique_id=1100352527]
 
-[node name="Lady" parent="NPC" unique_id=353091174 instance=ExtResource("16_ca42v")]
+[node name="Lady" parent="NPC" unique_id=145231533 instance=ExtResource("16_ca42v")]
 position = Vector2(312, -124)
 
 [node name="Man" parent="NPC" unique_id=1246233440 instance=ExtResource("20_1kice")]
 position = Vector2(1927, -108)
+
+[node name="King" parent="NPC" unique_id=353091174 instance=ExtResource("16_37s47")]
+position = Vector2(2840, -220)
