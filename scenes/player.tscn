@@ -166,10 +166,8 @@ script = ExtResource("1_g2els")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=800774879]
 sprite_frames = SubResource("SpriteFrames_qlg0r")
-animation = &"dead"
+animation = &"idle"
 autoplay = "idle"
-frame = 3
-frame_progress = 1.0
 flip_h = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=939421241]

@@ -15,7 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://dq7fia3ohj3qi" path="res://scenes/platform.tscn" id="11_kvpfn"]
 [ext_resource type="FontFile" uid="uid://dlx6t7w6cytep" path="res://assets/fonts/PixelOperator8.ttf" id="12_dinhu"]
 [ext_resource type="Texture2D" uid="uid://qbdsqs1dm0u4" path="res://assets/sprites/fourSeasonsPlatformer_ [tileset, version 2.0]/objects_/items_.png" id="12_rysoc"]
-[ext_resource type="PackedScene" path="res://scenes/lady.tscn" id="16_ca42v"]
+[ext_resource type="PackedScene" uid="uid://ibn3t5n3l4ys" path="res://scenes/lady.tscn" id="16_ca42v"]
 [ext_resource type="PackedScene" uid="uid://wr8l1h8ft48f" path="res://scenes/killzone.tscn" id="17_rysoc"]
 [ext_resource type="PackedScene" uid="uid://dxyo4aj6xf7qh" path="res://scenes/checkpoint.tscn" id="18_ssvqc"]
 [ext_resource type="PackedScene" uid="uid://cgticp2jfb3r5" path="res://scenes/slime.tscn" id="19_264po"]
