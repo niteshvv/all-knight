@@ -22,6 +22,7 @@
 [ext_resource type="PackedScene" uid="uid://cgticp2jfb3r5" path="res://scenes/slime.tscn" id="19_264po"]
 [ext_resource type="PackedScene" uid="uid://dthsfd2stp2ku" path="res://scenes/man.tscn" id="20_1kice"]
 [ext_resource type="PackedScene" uid="uid://jua2jc8mkcma" path="res://scenes/knight_1.tscn" id="22_37s47"]
+[ext_resource type="PackedScene" uid="uid://bak5d33uglt8d" path="res://scenes/enemy.tscn" id="23_bt5mj"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("9_vtaks")
@@ -2076,7 +2077,7 @@ tile_set = SubResource("TileSet_rysoc")
 
 [node name="Player" parent="." unique_id=1775269958 instance=ExtResource("6_kvpfn")]
 z_index = 1
-position = Vector2(2665, -285)
+position = Vector2(138, 115)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1631209157]
 zoom = Vector2(4, 4)
@@ -2277,3 +2278,6 @@ position = Vector2(2840, -220)
 
 [node name="Knight_1" parent="NPC" unique_id=1579826449 instance=ExtResource("22_37s47")]
 position = Vector2(3760, -268)
+
+[node name="Enemy" parent="NPC" unique_id=46840235 instance=ExtResource("23_bt5mj")]
+position = Vector2(3700, -268)

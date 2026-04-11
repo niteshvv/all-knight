@@ -11,7 +11,7 @@ func _on_body_entered(body: Node2D) -> void:
 		player_body = body
 		if get_parent().name == "Slime":
 			emit_signal("killed_by_slime")
-		elif sorry_label.visible == true:
+		elif sorry_label != null:
 			sorry_label.visible = false;
 	Engine.time_scale = 0.3
 	timer.start()
