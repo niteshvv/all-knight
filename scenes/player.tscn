@@ -293,6 +293,7 @@ shape = SubResource("CircleShape2D_tuyoq")
 position = Vector2(11, 6)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="SwordWeapon" unique_id=680489628]
+visible = false
 rotation = 1.5707964
 sprite_frames = SubResource("SpriteFrames_i4ail")
 animation = &"slash_right"
