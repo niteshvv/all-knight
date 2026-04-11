@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://c6j5kmlvgsb5c"]
+
+[ext_resource type="Script" uid="uid://pwspkewht7wx" path="res://scripts/enemy.gd" id="1_ybb2o"]
+[ext_resource type="PackedScene" uid="uid://wr8l1h8ft48f" path="res://scenes/killzone.tscn" id="3_7mjhv"]
+[ext_resource type="Texture2D" uid="uid://b1tv48ap28dfj" path="res://assets/sprites/desertSprites_ [version 1.0]/dinosaur_.png" id="3_qwydg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ra3w"]
+size = Vector2(10, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ybb2o"]
+atlas = ExtResource("3_qwydg")
+region = Rect2(0, 288, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qwydg"]
+atlas = ExtResource("3_qwydg")
+region = Rect2(32, 288, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7mjhv"]
+atlas = ExtResource("3_qwydg")
+region = Rect2(64, 288, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_focm0"]
+atlas = ExtResource("3_qwydg")
+region = Rect2(96, 288, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mdm24"]
+atlas = ExtResource("3_qwydg")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8i2d"]
+atlas = ExtResource("3_qwydg")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qwosw"]
+atlas = ExtResource("3_qwydg")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x81ab"]
+atlas = ExtResource("3_qwydg")
+region = Rect2(96, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i6h6m"]
+atlas = ExtResource("3_qwydg")
+region = Rect2(128, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xq1gb"]
+atlas = ExtResource("3_qwydg")
+region = Rect2(160, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x4lh8"]
+atlas = ExtResource("3_qwydg")
+region = Rect2(192, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lffyj"]
+atlas = ExtResource("3_qwydg")
+region = Rect2(224, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vnioy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ybb2o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qwydg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7mjhv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_focm0")
+}],
+"loop": false,
+"name": &"dead",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mdm24")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u8i2d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qwosw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x81ab")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i6h6m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xq1gb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x4lh8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lffyj")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2xjuo"]
+size = Vector2(8, 13)
+
+[node name="Dino" type="CharacterBody2D" unique_id=280424785]
+script = ExtResource("1_ybb2o")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=961133123]
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_4ra3w")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1565909714]
+sprite_frames = SubResource("SpriteFrames_vnioy")
+autoplay = "default"
+frame = 5
+frame_progress = 0.50698775
+
+[node name="Killzone" parent="." unique_id=1311405404 instance=ExtResource("3_7mjhv")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1558516935]
+position = Vector2(0, 4.5)
+shape = SubResource("RectangleShape2D_2xjuo")
+
+[node name="RayCast2DRight" type="RayCast2D" parent="." unique_id=264636662]
+position = Vector2(0, 9)
+target_position = Vector2(5, 0)
+
+[node name="RayCast2DLeft" type="RayCast2D" parent="." unique_id=1504352657]
+position = Vector2(0, 9)
+target_position = Vector2(-5, 0)
