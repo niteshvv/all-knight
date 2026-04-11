@@ -15,4 +15,4 @@ func _on_interacted():
 func _process(_delta):
 	if sword == null:
 		animated_sprite.flip_h = true
-		label.text = "The Excalibur chose you!"
+		label.text = "The Excalibur!\nIt chose you!"
