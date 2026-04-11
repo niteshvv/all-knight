@@ -1982,7 +1982,7 @@ sources/8 = SubResource("TileSetAtlasSource_5newe")
 sources/9 = SubResource("TileSetAtlasSource_37s47")
 sources/10 = SubResource("TileSetAtlasSource_1kice")
 
-[sub_resource type="Animation" id="Animation_ca42v"]
+[sub_resource type="Animation" id="Animation_37s47"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -1991,13 +1991,51 @@ tracks/0/path = NodePath(".:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(),
-"transitions": PackedFloat32Array(),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 0,
-"values": []
+"values": [Vector2(849, -107)]
 }
 
-[sub_resource type="Animation" id="Animation_rysoc"]
+[sub_resource type="Animation" id="Animation_bt5mj"]
+resource_name = "new_animation"
+length = 1.5
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(849, -107), Vector2(975, -107)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_e1j6l"]
+_data = {
+&"RESET": SubResource("Animation_37s47"),
+&"new_animation": SubResource("Animation_bt5mj")
+}
+
+[sub_resource type="Animation" id="Animation_e1j6l"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2120, -217)]
+}
+
+[sub_resource type="Animation" id="Animation_pl11u"]
 resource_name = "move"
 length = 2.0
 loop_mode = 2
@@ -2011,13 +2049,13 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 2),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Vector2(2119, -210), Vector2(2286, -210)]
+"values": [Vector2(2120, -217), Vector2(2287, -217)]
 }
 
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_ssvqc"]
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_bhx41"]
 _data = {
-&"RESET": SubResource("Animation_ca42v"),
-&"move": SubResource("Animation_rysoc")
+&"RESET": SubResource("Animation_e1j6l"),
+&"move": SubResource("Animation_pl11u")
 }
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_ssvqc"]
@@ -2034,7 +2072,7 @@ tile_set = SubResource("TileSet_rysoc")
 
 [node name="Player" parent="." unique_id=1775269958 instance=ExtResource("6_kvpfn")]
 z_index = 1
-position = Vector2(1622, -203)
+position = Vector2(105, 115)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1631209157]
 zoom = Vector2(4, 4)
@@ -2051,23 +2089,19 @@ position = Vector2(345, 55)
 [node name="Platform3" parent="Platform" unique_id=1772179225 instance=ExtResource("11_kvpfn")]
 position = Vector2(284, 25)
 
-[node name="Platform4" parent="Platform" unique_id=520962861 instance=ExtResource("11_kvpfn")]
-position = Vector2(849, -108)
+[node name="Platform4" parent="Platform" unique_id=127255353 instance=ExtResource("11_kvpfn")]
+position = Vector2(849, -107)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Platform/Platform4" unique_id=1260451405]
-libraries/ = SubResource("AnimationLibrary_ssvqc")
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Platform/Platform4" unique_id=2090217927]
+libraries/ = SubResource("AnimationLibrary_e1j6l")
+autoplay = &"new_animation"
+
+[node name="Platform5" parent="Platform" unique_id=464307359 instance=ExtResource("11_kvpfn")]
+position = Vector2(2120, -217)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Platform/Platform5" unique_id=1098395442]
+libraries/ = SubResource("AnimationLibrary_bhx41")
 autoplay = &"move"
-
-[node name="Platform5" parent="Platform" unique_id=1810294216 instance=ExtResource("11_kvpfn")]
-position = Vector2(2242.984, -210)
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Platform/Platform5" unique_id=573996788]
-libraries/ = SubResource("AnimationLibrary_ssvqc")
-autoplay = &"move"
-
-[node name="Sword" parent="Platform" unique_id=2036811593 instance=ExtResource("15_5newe")]
-position = Vector2(2907, -214.00009)
-rotation = 2.5277658
 
 [node name="Label" type="Node" parent="." unique_id=522394225]
 
@@ -2225,3 +2259,8 @@ position = Vector2(1927, -108)
 
 [node name="King" parent="NPC" unique_id=353091174 instance=ExtResource("16_37s47")]
 position = Vector2(2840, -220)
+
+[node name="Sword" parent="." unique_id=2036811593 instance=ExtResource("15_5newe")]
+position = Vector2(2907, -214.00009)
+rotation = 2.5277658
+scale = Vector2(0.99999994, 0.99999994)
