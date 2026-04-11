@@ -22,6 +22,7 @@ GlobalScript="*uid://drt2317sgdrjx"
 [global_group]
 
 Player=""
+Attackable=""
 
 [input]
 

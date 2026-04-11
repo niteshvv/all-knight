@@ -7,15 +7,13 @@ const JUMP_VELOCITY = -300.0
 @onready var sword_weapon: Node2D = $SwordWeapon
 @onready var sword_pos_right: Marker2D = $SwordPosRight
 @onready var sword_pos_left: Marker2D = $SwordPosLeft
+@onready var sword_collision: CollisionShape2D = $SwordWeapon/AnimatedSprite2D/Area2D/CollisionShape2D
 
 
 var is_dead = false
 var can_die = true
 
-func _ready():
-	sword_weapon.visible = false
-	sword_weapon.set_process(false)
-	sword_weapon.set_physics_process(false)
+signal sword_equipped
 
 func _physics_process(delta: float) -> void:
 	if is_dead:
@@ -62,9 +60,8 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 func equip_sword():
-	sword_weapon.visible = true
-	sword_weapon.set_process(true)
-	sword_weapon.set_physics_process(true)
+	emit_signal("sword_equipped")
+	
 
 func _dead():
 	is_dead = true

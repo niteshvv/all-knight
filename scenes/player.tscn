@@ -293,7 +293,6 @@ shape = SubResource("CircleShape2D_tuyoq")
 position = Vector2(11, 6)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="SwordWeapon" unique_id=680489628]
-visible = false
 rotation = 1.5707964
 sprite_frames = SubResource("SpriteFrames_i4ail")
 animation = &"slash_right"
@@ -314,3 +313,5 @@ position = Vector2(11, 6)
 
 [node name="SwordPosLeft" type="Marker2D" parent="." unique_id=2118796088]
 position = Vector2(-11, 6)
+
+[connection signal="body_entered" from="SwordWeapon/AnimatedSprite2D/Area2D" to="SwordWeapon/AnimatedSprite2D" method="_on_area_2d_body_entered"]
