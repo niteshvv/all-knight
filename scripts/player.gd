@@ -12,6 +12,11 @@ const JUMP_VELOCITY = -300.0
 var is_dead = false
 var can_die = true
 
+func _ready():
+	sword_weapon.visible = false
+	sword_weapon.set_process(false)
+	sword_weapon.set_physics_process(false)
+
 func _physics_process(delta: float) -> void:
 	if is_dead:
 		return
@@ -55,6 +60,11 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 
 	move_and_slide()
+
+func equip_sword():
+	sword_weapon.visible = true
+	sword_weapon.set_process(true)
+	sword_weapon.set_physics_process(true)
 
 func _dead():
 	is_dead = true
