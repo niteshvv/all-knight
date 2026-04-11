@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://hv7q63uhgy4o"]
 
-[ext_resource type="Script" uid="uid://ddfawvhh4s125" path="res://scripts/lady.gd" id="1_h63cl"]
+[ext_resource type="Script" uid="uid://dlw4t82ika67k" path="res://scripts/king.gd" id="1_h63cl"]
 [ext_resource type="Texture2D" uid="uid://ujwx35h0i617" path="res://assets/sprites/camelot_ [version 1.0]/arthurPendragon_.png" id="2_h63cl"]
 [ext_resource type="PackedScene" uid="uid://dkr6hq7sie10u" path="res://scenes/interactable.tscn" id="3_y26ih"]
 [ext_resource type="FontFile" uid="uid://dmlunufd5e5ci" path="res://assets/fonts/diffusion/ttf/diffusion-bold.ttf" id="4_6iuwv"]
+[ext_resource type="PackedScene" uid="uid://c5gvi23x8hh44" path="res://scenes/sword.tscn" id="5_o8jf3"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_o8jf3"]
 atlas = ExtResource("2_h63cl")
@@ -68,14 +69,18 @@ disabled = true
 visible = false
 offset_left = -16.0
 offset_top = -22.0
-offset_right = 16.0
+offset_right = 20.0
 offset_bottom = -6.0
 theme_override_colors/font_color = Color(0.06684141, 0.06684141, 0.06684141, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_6iuwv")
 theme_override_font_sizes/font_size = 4
 theme_override_styles/normal = SubResource("StyleBoxFlat_abbc4")
-text = "Go ahead,
+text = "Go on,
 Try your luck"
 horizontal_alignment = 1
 autowrap_mode = 2
+
+[node name="Sword" parent="." unique_id=2036811593 instance=ExtResource("5_o8jf3")]
+position = Vector2(67.00001, 5.999996)
+rotation = 2.488004
