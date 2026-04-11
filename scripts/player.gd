@@ -4,6 +4,10 @@ extends CharacterBody2D
 const SPEED = 130.0
 const JUMP_VELOCITY = -300.0
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
+@onready var sword_weapon: Node2D = $SwordWeapon
+@onready var sword_pos_right: Marker2D = $SwordPosRight
+@onready var sword_pos_left: Marker2D = $SwordPosLeft
+
 
 var is_dead = false
 var can_die = true
@@ -26,8 +30,12 @@ func _physics_process(delta: float) -> void:
 	#player flip
 	if direction > 0:
 		animated_sprite.flip_h = true
+		sword_weapon.position = sword_pos_right.position
+		sword_weapon.scale.x = 1
 	elif direction < 0:
 		animated_sprite.flip_h = false
+		sword_weapon.position = sword_pos_left.position
+		sword_weapon.scale.x = -1
 	
 	#player animations
 	if is_on_floor():
