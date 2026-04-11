@@ -29,6 +29,12 @@ func _sword_on():
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	var hit_position = global_position
 	try_break_tile(hit_position)
+	kill_enemy(body)
+	
+func kill_enemy(body):
+	if body.is_in_group("Attackable") && body._can_die():
+		print("killing enemy")
+		body.killed()
 
 func try_break_tile(hit_position: Vector2):
 	var local_pos = tilemap_layer.to_local(hit_position)
