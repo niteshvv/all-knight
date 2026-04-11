@@ -66,16 +66,17 @@ disabled = true
 
 [node name="Label" type="Label" parent="." unique_id=681459845]
 visible = false
-offset_left = -12.0
-offset_top = -21.0
-offset_right = 12.0
-offset_bottom = -5.0
+offset_left = -31.0
+offset_top = -22.0
+offset_right = 32.0
+offset_bottom = -6.0
 theme_override_colors/font_color = Color(0.06684141, 0.06684141, 0.06684141, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("4_ye2p6")
 theme_override_font_sizes/font_size = 4
 theme_override_styles/normal = SubResource("StyleBoxFlat_abbc4")
-text = "Thank you!
-I'm saved!"
+text = "Thank you fellow knight.
+I'm saved."
 horizontal_alignment = 1
+vertical_alignment = 1
 autowrap_mode = 2
