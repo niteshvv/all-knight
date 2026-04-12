@@ -2362,7 +2362,7 @@ tile_set = SubResource("TileSet_rysoc")
 
 [node name="Player" parent="." unique_id=1775269958 instance=ExtResource("6_kvpfn")]
 z_index = 2
-position = Vector2(3977, -366)
+position = Vector2(2665, -288)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1631209157]
 zoom = Vector2(4, 4)
@@ -2692,3 +2692,6 @@ position = Vector2(5623, -675)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="KillzoneLava" unique_id=464753029]
 shape = SubResource("SegmentShape2D_pl11u")
+
+[node name="Demon" parent="." unique_id=1875547083 instance=ExtResource("24_e1j6l")]
+position = Vector2(4401, -204)

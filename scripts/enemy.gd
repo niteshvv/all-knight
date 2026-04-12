@@ -7,9 +7,16 @@ var direction = 1
 @onready var raycast_left: RayCast2D = $RayCast2DLeft
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var killzone: Area2D = $Killzone
+@onready var collision_shape: CollisionShape2D = $CollisionShape2D
 
 var is_dead = false
 var can_die = true
+
+func _ready():
+	for enemy in get_tree().get_nodes_in_group("Attackable"):
+		if enemy != self:
+			raycast_right.add_exception(enemy)
+			raycast_left.add_exception(enemy)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
