@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://dgrqfrhtpxpig"]
+
+[ext_resource type="Script" uid="uid://pwspkewht7wx" path="res://scripts/enemy.gd" id="1_ogg2i"]
+[ext_resource type="PackedScene" uid="uid://wr8l1h8ft48f" path="res://scenes/killzone.tscn" id="3_oynbf"]
+[ext_resource type="Texture2D" uid="uid://cdtg3dhskojuc" path="res://assets/sprites/Sprites [Enemies]/Bee/Bee.png" id="3_qf6nb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ra3w"]
+size = Vector2(10, 9)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oynbf"]
+atlas = ExtResource("3_qf6nb")
+region = Rect2(0, 72, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nkr4b"]
+atlas = ExtResource("3_qf6nb")
+region = Rect2(24, 72, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kro73"]
+atlas = ExtResource("3_qf6nb")
+region = Rect2(48, 72, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qe60h"]
+atlas = ExtResource("3_qf6nb")
+region = Rect2(72, 72, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vnioy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"dead",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oynbf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nkr4b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kro73")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qe60h")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2xjuo"]
+size = Vector2(8, 12)
+
+[node name="Bee" type="CharacterBody2D" unique_id=280424785 groups=["Attackable"]]
+script = ExtResource("1_ogg2i")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=961133123]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_4ra3w")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1565909714]
+sprite_frames = SubResource("SpriteFrames_vnioy")
+autoplay = "default"
+
+[node name="Killzone" parent="." unique_id=1311405404 instance=ExtResource("3_oynbf")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1558516935]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_2xjuo")
+
+[node name="RayCast2DRight" type="RayCast2D" parent="." unique_id=264636662]
+position = Vector2(0, 2)
+target_position = Vector2(5, 0)
+
+[node name="RayCast2DLeft" type="RayCast2D" parent="." unique_id=1504352657]
+position = Vector2(0, 2)
+target_position = Vector2(-5, 0)

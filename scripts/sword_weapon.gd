@@ -5,7 +5,7 @@ extends AnimatedSprite2D
 @onready var tilemap_layer: TileMapLayer = $"../../../TileMapLayer_mid"
 @onready var player: CharacterBody2D = $"../.."
 
-var have_sword = false
+var have_sword = true
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -33,7 +33,6 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 	
 func kill_enemy(body):
 	if body.is_in_group("Attackable") && body._can_die():
-		print("killing enemy")
 		body.killed()
 
 func try_break_tile(hit_position: Vector2):
