@@ -2359,7 +2359,7 @@ tile_set = SubResource("TileSet_rysoc")
 
 [node name="Player" parent="." unique_id=1775269958 instance=ExtResource("6_kvpfn")]
 z_index = 2
-position = Vector2(102, 115)
+position = Vector2(5241, -557)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1631209157]
 zoom = Vector2(4, 4)
@@ -2525,14 +2525,14 @@ text = "Ah, a sword"
 horizontal_alignment = 1
 
 [node name="Label9" type="Label" parent="Label" unique_id=600611260]
-offset_left = 3517.0
-offset_top = -331.0
-offset_right = 3670.0
-offset_bottom = -308.0
+offset_left = 3526.0
+offset_top = -334.0
+offset_right = 3679.0
+offset_bottom = -311.0
 theme_override_colors/font_color = Color(0.12941177, 0.2901961, 0.654902, 1)
 theme_override_fonts/font = ExtResource("12_dinhu")
 theme_override_font_sizes/font_size = 8
-text = "That knight needs saving"
+text = "Free the knight"
 horizontal_alignment = 1
 
 [node name="Label10" type="Label" parent="Label" unique_id=870005547]
