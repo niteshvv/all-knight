@@ -16,8 +16,8 @@ func _on_body_entered(body: Node2D) -> void:
 			emit_signal("killed_by_lava")
 		elif sorry_label != null:
 			sorry_label.visible = false;
-	Engine.time_scale = 0.3
-	timer.start()
+		Engine.time_scale = 0.3
+		timer.start()
 
 func _on_timer_timeout() -> void:
 	killPlayer(player_body)

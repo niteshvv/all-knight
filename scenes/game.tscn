@@ -2720,6 +2720,36 @@ position = Vector2(6681, -874)
 [node name="Bee6" parent="Enemy" unique_id=544488690 instance=ExtResource("27_sww3w")]
 position = Vector2(6186, -890)
 
+[node name="Demon5" parent="Enemy" unique_id=1141550297 instance=ExtResource("24_e1j6l")]
+position = Vector2(6968, -444)
+
+[node name="Demon6" parent="Enemy" unique_id=247438760 instance=ExtResource("24_e1j6l")]
+position = Vector2(6922, -444)
+
+[node name="Demon7" parent="Enemy" unique_id=907588719 instance=ExtResource("24_e1j6l")]
+position = Vector2(7016, -444)
+
+[node name="Demon8" parent="Enemy" unique_id=1365749003 instance=ExtResource("24_e1j6l")]
+position = Vector2(6944, -444)
+
+[node name="Demon9" parent="Enemy" unique_id=232093253 instance=ExtResource("24_e1j6l")]
+position = Vector2(6992, -444)
+
+[node name="Goblin4" parent="Enemy" unique_id=1463024140 instance=ExtResource("23_bt5mj")]
+position = Vector2(7128, -556)
+
+[node name="Goblin5" parent="Enemy" unique_id=618732313 instance=ExtResource("23_bt5mj")]
+position = Vector2(7255, -556)
+
+[node name="Goblin6" parent="Enemy" unique_id=982243335 instance=ExtResource("23_bt5mj")]
+position = Vector2(7192, -556)
+
+[node name="Goblin7" parent="Enemy" unique_id=728070655 instance=ExtResource("23_bt5mj")]
+position = Vector2(7160, -556)
+
+[node name="Goblin8" parent="Enemy" unique_id=1983375660 instance=ExtResource("23_bt5mj")]
+position = Vector2(7224, -556)
+
 [node name="Killzone2" type="Node" parent="." unique_id=1281444403]
 
 [node name="Lava2" parent="Killzone2" unique_id=505817149 instance=ExtResource("27_qnb83")]
