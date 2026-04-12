@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dfh8uvmytxba3"]
+
+[ext_resource type="PackedScene" uid="uid://wr8l1h8ft48f" path="res://scenes/killzone.tscn" id="1_a5s42"]
+[ext_resource type="Script" uid="uid://bg43pdxb1ucv5" path="res://scripts/lava.gd" id="1_dw3wf"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_a5s42"]
+b = Vector2(535, 0)
+
+[node name="Lava" type="Node2D" unique_id=505817149]
+script = ExtResource("1_dw3wf")
+
+[node name="Killzone" parent="." unique_id=1311405404 instance=ExtResource("1_a5s42")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1387498878]
+shape = SubResource("SegmentShape2D_a5s42")

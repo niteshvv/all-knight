@@ -4,6 +4,7 @@ extends Area2D
 var player_body = null
 
 signal killed_by_slime
+signal killed_by_lava
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("Player") && body._can_die():
@@ -11,6 +12,8 @@ func _on_body_entered(body: Node2D) -> void:
 		player_body = body
 		if get_parent().name == "Slime":
 			emit_signal("killed_by_slime")
+		if get_parent().name == "Lava":
+			emit_signal("killed_by_lava")
 		elif sorry_label != null:
 			sorry_label.visible = false;
 	Engine.time_scale = 0.3

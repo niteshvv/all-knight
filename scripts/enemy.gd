@@ -38,6 +38,8 @@ func killed():
 	is_dead = true
 	can_die = false
 	animated_sprite.play("dead")
+	collision_shape.queue_free()
+	killzone.queue_free()
 	
 func _can_die():
 	return can_die

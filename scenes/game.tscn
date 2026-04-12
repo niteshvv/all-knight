@@ -26,6 +26,7 @@
 [ext_resource type="PackedScene" uid="uid://jua2jc8mkcma" path="res://scenes/knight_1.tscn" id="22_37s47"]
 [ext_resource type="PackedScene" uid="uid://bak5d33uglt8d" path="res://scenes/goblin.tscn" id="23_bt5mj"]
 [ext_resource type="PackedScene" uid="uid://bguoe3ukyh60m" path="res://scenes/demon.tscn" id="24_e1j6l"]
+[ext_resource type="PackedScene" uid="uid://dfh8uvmytxba3" path="res://scenes/lava.tscn" id="27_qnb83"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("9_vtaks")
@@ -2346,10 +2347,6 @@ _data = {
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_ssvqc"]
 
-[sub_resource type="SegmentShape2D" id="SegmentShape2D_pl11u"]
-a = Vector2(-104, -1)
-b = Vector2(138, -1)
-
 [node name="Game" type="Node2D" unique_id=164989430]
 
 [node name="TileMapLayer_background" type="TileMapLayer" parent="." unique_id=525200761]
@@ -2362,7 +2359,7 @@ tile_set = SubResource("TileSet_rysoc")
 
 [node name="Player" parent="." unique_id=1775269958 instance=ExtResource("6_kvpfn")]
 z_index = 2
-position = Vector2(2665, -288)
+position = Vector2(102, 115)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1631209157]
 zoom = Vector2(4, 4)
@@ -2552,13 +2549,14 @@ horizontal_alignment = 1
 
 [node name="Label12" type="Label" parent="Label" unique_id=2045961850]
 offset_left = 5158.0
-offset_top = -639.0
+offset_top = -644.0
 offset_right = 5302.0
-offset_bottom = -616.0
+offset_bottom = -621.0
 theme_override_colors/font_color = Color(0.12941177, 0.2901961, 0.654902, 1)
 theme_override_fonts/font = ExtResource("12_dinhu")
 theme_override_font_sizes/font_size = 8
-text = "Hot Lava Ahead!"
+text = "Warning:
+Hot Lava Ahead!"
 horizontal_alignment = 1
 
 [node name="Label11" type="Label" parent="Label" unique_id=1979629097]
@@ -2573,7 +2571,8 @@ text = "This fall is safe.
 Source: Trust me again"
 horizontal_alignment = 1
 
-[node name="Label13" type="Label" parent="Label" unique_id=375622627]
+[node name="lava_label" type="Label" parent="Label" unique_id=375622627]
+visible = false
 offset_left = 5508.0
 offset_top = -743.0
 offset_right = 5652.0
@@ -2687,11 +2686,9 @@ position = Vector2(3700, -268)
 [node name="Demon" parent="Enemy" unique_id=50125819 instance=ExtResource("24_e1j6l")]
 position = Vector2(4328, -204)
 
-[node name="KillzoneLava" parent="." unique_id=1382336953 instance=ExtResource("17_rysoc")]
-position = Vector2(5623, -675)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="KillzoneLava" unique_id=464753029]
-shape = SubResource("SegmentShape2D_pl11u")
-
-[node name="Demon" parent="." unique_id=1875547083 instance=ExtResource("24_e1j6l")]
+[node name="Demon2" parent="Enemy" unique_id=1875547083 instance=ExtResource("24_e1j6l")]
 position = Vector2(4401, -204)
+
+[node name="Lava" parent="." unique_id=505817149 instance=ExtResource("27_qnb83")]
+position = Vector2(5511.0005, -674)
+scale = Vector2(0.47996092, 1)
