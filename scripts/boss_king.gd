@@ -49,8 +49,6 @@ func killed():
 		hit+=1
 		label.visible = true
 		label.text = "Hey! That is my sword!"
-		print("hitting")
-		print(hit)
 		animated_sprite.play("hit")
 		await animated_sprite.animation_finished
 		is_idle = false

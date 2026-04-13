@@ -189,7 +189,7 @@ shape = SubResource("RectangleShape2D_4ra3w")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1565909714]
 sprite_frames = SubResource("SpriteFrames_vnioy")
 autoplay = "default"
-frame_progress = 0.71372664
+frame_progress = 0.5608942
 
 [node name="Killzone" parent="." unique_id=1311405404 instance=ExtResource("3_mwpa5")]
 
