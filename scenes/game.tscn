@@ -30,6 +30,8 @@
 [ext_resource type="PackedScene" uid="uid://ckwwl42qocbwx" path="res://scenes/blueKnight_flipped.tscn" id="26_sgl2t"]
 [ext_resource type="PackedScene" uid="uid://dfh8uvmytxba3" path="res://scenes/lava.tscn" id="27_qnb83"]
 [ext_resource type="PackedScene" uid="uid://dgrqfrhtpxpig" path="res://scenes/bee.tscn" id="27_sww3w"]
+[ext_resource type="PackedScene" uid="uid://b8tt7fuqufcrx" path="res://scenes/demon_flipped.tscn" id="31_qouja"]
+[ext_resource type="PackedScene" uid="uid://d1rmgl5vpy3k" path="res://scenes/goblin_flipped.tscn" id="31_wljb1"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("9_vtaks")
@@ -2366,7 +2368,7 @@ tile_set = SubResource("TileSet_rysoc")
 
 [node name="Player" parent="." unique_id=1775269958 instance=ExtResource("6_kvpfn")]
 z_index = 2
-position = Vector2(5922, -750)
+position = Vector2(5923, -749)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1631209157]
 zoom = Vector2(4, 4)
@@ -2700,10 +2702,7 @@ position = Vector2(6032, -828)
 position = Vector2(3700, -268)
 
 [node name="Demon" parent="Enemy" unique_id=50125819 instance=ExtResource("24_e1j6l")]
-position = Vector2(4328, -204)
-
-[node name="Demon2" parent="Enemy" unique_id=1875547083 instance=ExtResource("24_e1j6l")]
-position = Vector2(4401, -204)
+position = Vector2(4329, -204)
 
 [node name="Goblin2" parent="Enemy" unique_id=680179863 instance=ExtResource("23_bt5mj")]
 position = Vector2(6089, -828)
@@ -2713,9 +2712,6 @@ position = Vector2(6112, -828)
 
 [node name="Demon3" parent="Enemy" unique_id=1832770158 instance=ExtResource("24_e1j6l")]
 position = Vector2(6200, -716)
-
-[node name="Demon4" parent="Enemy" unique_id=1214927533 instance=ExtResource("24_e1j6l")]
-position = Vector2(6280, -716)
 
 [node name="Bee" parent="Enemy" unique_id=82135821 instance=ExtResource("27_sww3w")]
 position = Vector2(6329, -873)
@@ -2736,19 +2732,13 @@ position = Vector2(6681, -874)
 position = Vector2(6186, -890)
 
 [node name="Demon5" parent="Enemy" unique_id=1141550297 instance=ExtResource("24_e1j6l")]
-position = Vector2(6968, -444)
+position = Vector2(6793, -444)
 
 [node name="Demon6" parent="Enemy" unique_id=247438760 instance=ExtResource("24_e1j6l")]
-position = Vector2(6922, -444)
+position = Vector2(6872, -444)
 
 [node name="Demon7" parent="Enemy" unique_id=907588719 instance=ExtResource("24_e1j6l")]
-position = Vector2(7016, -444)
-
-[node name="Demon8" parent="Enemy" unique_id=1365749003 instance=ExtResource("24_e1j6l")]
-position = Vector2(6944, -444)
-
-[node name="Demon9" parent="Enemy" unique_id=232093253 instance=ExtResource("24_e1j6l")]
-position = Vector2(6992, -444)
+position = Vector2(6975, -444)
 
 [node name="Goblin4" parent="Enemy" unique_id=1463024140 instance=ExtResource("23_bt5mj")]
 position = Vector2(7128, -556)
@@ -2759,11 +2749,29 @@ position = Vector2(7255, -556)
 [node name="Goblin6" parent="Enemy" unique_id=982243335 instance=ExtResource("23_bt5mj")]
 position = Vector2(7192, -556)
 
-[node name="Goblin7" parent="Enemy" unique_id=728070655 instance=ExtResource("23_bt5mj")]
-position = Vector2(7160, -556)
+[node name="Demon2" parent="Enemy" unique_id=1316405574 instance=ExtResource("31_qouja")]
+position = Vector2(4440, -204)
 
-[node name="Goblin8" parent="Enemy" unique_id=1983375660 instance=ExtResource("23_bt5mj")]
+[node name="Demon4" parent="Enemy" unique_id=744018367 instance=ExtResource("31_qouja")]
+position = Vector2(6328, -716)
+
+[node name="Demon8" parent="Enemy" unique_id=529240612 instance=ExtResource("31_qouja")]
+position = Vector2(7016, -444)
+
+[node name="Demon9" parent="Enemy" unique_id=1136388903 instance=ExtResource("31_qouja")]
+position = Vector2(6832, -444)
+
+[node name="Goblin7" parent="Enemy" unique_id=1331400534 instance=ExtResource("31_wljb1")]
 position = Vector2(7224, -556)
+
+[node name="Goblin8" parent="Enemy" unique_id=961755640 instance=ExtResource("31_wljb1")]
+position = Vector2(7159, -556)
+
+[node name="Demon10" parent="Enemy" unique_id=2025999054 instance=ExtResource("31_qouja")]
+position = Vector2(6936, -444)
+
+[node name="Goblin9" parent="Enemy" unique_id=1153919449 instance=ExtResource("31_wljb1")]
+position = Vector2(7096, -556)
 
 [node name="Killzone2" type="Node" parent="." unique_id=1281444403]
 

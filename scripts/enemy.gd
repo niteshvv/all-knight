@@ -17,9 +17,11 @@ func _ready():
 		if enemy != self:
 			raycast_right.add_exception(enemy)
 			raycast_left.add_exception(enemy)
+	if animated_sprite.flip_h == true:
+		direction = -1
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _physics_process(delta: float) -> void:
 	
 	if is_dead:
 		return
@@ -38,8 +40,9 @@ func killed():
 	is_dead = true
 	can_die = false
 	animated_sprite.play("dead")
-	collision_shape.queue_free()
-	killzone.queue_free()
+	collision_shape.set_deferred("disabled", true)
+	killzone.set_deferred("monitoring", false)
+	killzone.set_deferred("monitorable", false)
 	
 func _can_die():
 	return can_die
