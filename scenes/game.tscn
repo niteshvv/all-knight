@@ -26,6 +26,7 @@
 [ext_resource type="PackedScene" uid="uid://jua2jc8mkcma" path="res://scenes/knight_1.tscn" id="22_37s47"]
 [ext_resource type="PackedScene" uid="uid://bak5d33uglt8d" path="res://scenes/goblin.tscn" id="23_bt5mj"]
 [ext_resource type="PackedScene" uid="uid://bguoe3ukyh60m" path="res://scenes/demon.tscn" id="24_e1j6l"]
+[ext_resource type="PackedScene" uid="uid://es214c16krhc" path="res://scenes/prince.tscn" id="25_suyxu"]
 [ext_resource type="PackedScene" uid="uid://dfh8uvmytxba3" path="res://scenes/lava.tscn" id="27_qnb83"]
 [ext_resource type="PackedScene" uid="uid://dgrqfrhtpxpig" path="res://scenes/bee.tscn" id="27_sww3w"]
 
@@ -691,10 +692,12 @@ texture = ExtResource("4_ir15t")
 2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 3:0/0 = 0
 3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0/custom_data_0 = true
 4:0/0 = 0
 4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 5:0/0 = 0
 5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:0/0/custom_data_0 = true
 6:0/0 = 0
 6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 7:0/0 = 0
@@ -716,10 +719,12 @@ texture = ExtResource("4_ir15t")
 2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 3:1/0 = 0
 3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0/custom_data_0 = true
 4:1/0 = 0
 4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 5:1/0 = 0
 5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0/custom_data_0 = true
 6:1/0 = 0
 6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 7:1/0 = 0
@@ -2676,8 +2681,11 @@ position = Vector2(1927, -108)
 [node name="King" parent="NPC" unique_id=353091174 instance=ExtResource("16_37s47")]
 position = Vector2(2840, -220)
 
-[node name="Knight_1" parent="NPC" unique_id=1579826449 instance=ExtResource("22_37s47")]
+[node name="BlueKnight_1" parent="NPC" unique_id=1579826449 instance=ExtResource("22_37s47")]
 position = Vector2(3760, -268)
+
+[node name="Prince" parent="NPC" unique_id=1672373297 instance=ExtResource("25_suyxu")]
+position = Vector2(7328, -556)
 
 [node name="Enemy" type="Node" parent="." unique_id=1906872207]
 
