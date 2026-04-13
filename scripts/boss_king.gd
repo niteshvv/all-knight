@@ -10,6 +10,7 @@ var direction = 1
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
 @onready var label: Label = $Label
 @onready var interactable: Area2D = $Interactable
+@onready var secret_label: Label = $"../Label/secret_label"
 
 var is_dead = false
 var can_die = true
@@ -58,6 +59,7 @@ func killed():
 		is_dead = true
 		can_die = false
 		label.visible = false
+		secret_label.visible = true
 		animated_sprite.play("dead")
 		collision_shape.set_deferred("disabled", true)
 		killzone.set_deferred("monitoring", false)

@@ -2650,6 +2650,19 @@ text = "Jump hard right
 if you want to survive"
 horizontal_alignment = 1
 
+[node name="secret_label" type="Label" parent="Label" unique_id=175840686]
+visible = false
+offset_left = 8264.0
+offset_top = -859.0
+offset_right = 8453.0
+offset_bottom = -836.0
+theme_override_colors/font_color = Color(0.039215688, 0.59607846, 0.84705883, 1)
+theme_override_fonts/font = ExtResource("12_dinhu")
+theme_override_font_sizes/font_size = 8
+text = "Congrats!
+You won the secret boss fight!"
+horizontal_alignment = 1
+
 [node name="lava_label" type="Label" parent="Label" unique_id=375622627]
 offset_left = 5508.0
 offset_top = -733.0
@@ -2704,6 +2717,9 @@ shape = SubResource("WorldBoundaryShape2D_ssvqc")
 
 [node name="Slime" parent="." unique_id=126127974 instance=ExtResource("19_264po")]
 position = Vector2(1482, -124)
+
+[node name="BossKing" parent="." unique_id=360352088 instance=ExtResource("27_v2yb1")]
+position = Vector2(8360, -811)
 
 [node name="Dino" parent="." unique_id=280424785 instance=ExtResource("17_bhx41")]
 position = Vector2(5557, -684)
@@ -2855,6 +2871,3 @@ scale = Vector2(0.08979036, -2.181312)
 [node name="Lava" parent="Killzone2" unique_id=27190159 instance=ExtResource("27_qnb83")]
 position = Vector2(5511.0005, -674)
 scale = Vector2(0.47996092, 1)
-
-[node name="BossKing" parent="." unique_id=360352088 instance=ExtResource("27_v2yb1")]
-position = Vector2(8360, -811)
