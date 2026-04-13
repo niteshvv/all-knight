@@ -1,6 +1,6 @@
 extends Node2D
 @onready var killzone: Area2D = $Killzone
-@onready var lava_label: Label = $"../Label/lava_label"
+@onready var lava_label: Label = $"../../Label/lava_label"
 
 
 # Called when the node enters the scene tree for the first time.
@@ -9,4 +9,4 @@ func _ready() -> void:
 
 
 func _on_kill():
-	lava_label.visible = true
+	lava_label.text = "Maybe ride the dino?"
