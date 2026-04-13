@@ -27,6 +27,7 @@
 [ext_resource type="PackedScene" uid="uid://bak5d33uglt8d" path="res://scenes/goblin.tscn" id="23_bt5mj"]
 [ext_resource type="PackedScene" uid="uid://bguoe3ukyh60m" path="res://scenes/demon.tscn" id="24_e1j6l"]
 [ext_resource type="PackedScene" uid="uid://es214c16krhc" path="res://scenes/prince.tscn" id="25_suyxu"]
+[ext_resource type="PackedScene" uid="uid://ckwwl42qocbwx" path="res://scenes/blueKnight_flipped.tscn" id="26_sgl2t"]
 [ext_resource type="PackedScene" uid="uid://dfh8uvmytxba3" path="res://scenes/lava.tscn" id="27_qnb83"]
 [ext_resource type="PackedScene" uid="uid://dgrqfrhtpxpig" path="res://scenes/bee.tscn" id="27_sww3w"]
 
@@ -2687,11 +2688,11 @@ position = Vector2(3760, -268)
 [node name="Prince" parent="NPC" unique_id=1672373297 instance=ExtResource("25_suyxu")]
 position = Vector2(7328, -556)
 
-[node name="BlueKnight2" parent="NPC" unique_id=1010010199 instance=ExtResource("22_37s47")]
-position = Vector2(6032, -828)
-
 [node name="BlueKnight3" parent="NPC" unique_id=1006457105 instance=ExtResource("22_37s47")]
 position = Vector2(6367, -716)
+
+[node name="BlueKnight2" parent="NPC" unique_id=388077610 instance=ExtResource("26_sgl2t")]
+position = Vector2(6032, -828)
 
 [node name="Enemy" type="Node" parent="." unique_id=1906872207]
 
