@@ -3054,3 +3054,120 @@ position = Vector2(4901, -730)
 
 [node name="Coin56" parent="Coins" unique_id=1128988612 instance=ExtResource("34_js0lu")]
 position = Vector2(4889, -742)
+
+[node name="Coin57" parent="Coins" unique_id=1061813018 instance=ExtResource("34_js0lu")]
+position = Vector2(4743, -318)
+
+[node name="Coin58" parent="Coins" unique_id=837923360 instance=ExtResource("34_js0lu")]
+position = Vector2(4798, -359)
+
+[node name="Coin59" parent="Coins" unique_id=758465290 instance=ExtResource("34_js0lu")]
+position = Vector2(5001, -390)
+
+[node name="Coin60" parent="Coins" unique_id=384239322 instance=ExtResource("34_js0lu")]
+position = Vector2(5032, -390)
+
+[node name="Coin61" parent="Coins" unique_id=323938275 instance=ExtResource("34_js0lu")]
+position = Vector2(4968, -390)
+
+[node name="Coin62" parent="Coins" unique_id=1398234333 instance=ExtResource("34_js0lu")]
+position = Vector2(5064, -390)
+
+[node name="Coin63" parent="Coins" unique_id=1387107353 instance=ExtResource("34_js0lu")]
+position = Vector2(5160, -439)
+
+[node name="Coin64" parent="Coins" unique_id=128460666 instance=ExtResource("34_js0lu")]
+position = Vector2(5176, -470)
+
+[node name="Coin65" parent="Coins" unique_id=2093246461 instance=ExtResource("34_js0lu")]
+position = Vector2(5192, -502)
+
+[node name="Coin66" parent="Coins" unique_id=53392931 instance=ExtResource("34_js0lu")]
+position = Vector2(5272, -582)
+
+[node name="Coin67" parent="Coins" unique_id=122100394 instance=ExtResource("34_js0lu")]
+position = Vector2(6232, -790)
+
+[node name="Coin68" parent="Coins" unique_id=887837389 instance=ExtResource("34_js0lu")]
+position = Vector2(6304, -838)
+
+[node name="Coin69" parent="Coins" unique_id=1123582505 instance=ExtResource("34_js0lu")]
+position = Vector2(6712, -839)
+
+[node name="Coin70" parent="Coins" unique_id=279926528 instance=ExtResource("34_js0lu")]
+position = Vector2(6712, -839)
+
+[node name="Coin71" parent="Coins" unique_id=978385937 instance=ExtResource("34_js0lu")]
+position = Vector2(6712, -791)
+
+[node name="Coin72" parent="Coins" unique_id=927851929 instance=ExtResource("34_js0lu")]
+position = Vector2(6712, -743)
+
+[node name="Coin73" parent="Coins" unique_id=332517141 instance=ExtResource("34_js0lu")]
+position = Vector2(6712, -694)
+
+[node name="Coin74" parent="Coins" unique_id=594039394 instance=ExtResource("34_js0lu")]
+position = Vector2(6712, -647)
+
+[node name="Coin75" parent="Coins" unique_id=1147329228 instance=ExtResource("34_js0lu")]
+position = Vector2(6712, -599)
+
+[node name="Coin76" parent="Coins" unique_id=730751089 instance=ExtResource("34_js0lu")]
+position = Vector2(7649, -620)
+
+[node name="Coin77" parent="Coins" unique_id=333359981 instance=ExtResource("34_js0lu")]
+position = Vector2(7649, -620)
+
+[node name="Coin78" parent="Coins" unique_id=86858883 instance=ExtResource("34_js0lu")]
+position = Vector2(7649, -647)
+
+[node name="Coin79" parent="Coins" unique_id=765645215 instance=ExtResource("34_js0lu")]
+position = Vector2(7649, -674)
+
+[node name="Coin80" parent="Coins" unique_id=581979642 instance=ExtResource("34_js0lu")]
+position = Vector2(7464, -486)
+
+[node name="Coin81" parent="Coins" unique_id=1562136326 instance=ExtResource("34_js0lu")]
+position = Vector2(7480, -486)
+
+[node name="Coin82" parent="Coins" unique_id=944729123 instance=ExtResource("34_js0lu")]
+position = Vector2(7464, -502)
+
+[node name="Coin83" parent="Coins" unique_id=1409934700 instance=ExtResource("34_js0lu")]
+position = Vector2(7480, -502)
+
+[node name="Coin84" parent="Coins" unique_id=668020167 instance=ExtResource("34_js0lu")]
+position = Vector2(7496, -502)
+
+[node name="Coin85" parent="Coins" unique_id=2096984475 instance=ExtResource("34_js0lu")]
+position = Vector2(7512, -502)
+
+[node name="Coin86" parent="Coins" unique_id=1312176347 instance=ExtResource("34_js0lu")]
+position = Vector2(7528, -534)
+
+[node name="Coin87" parent="Coins" unique_id=187203148 instance=ExtResource("34_js0lu")]
+position = Vector2(7544, -534)
+
+[node name="Coin88" parent="Coins" unique_id=472331014 instance=ExtResource("34_js0lu")]
+position = Vector2(7560, -566)
+
+[node name="Coin89" parent="Coins" unique_id=190457569 instance=ExtResource("34_js0lu")]
+position = Vector2(7576, -566)
+
+[node name="Coin90" parent="Coins" unique_id=53872304 instance=ExtResource("34_js0lu")]
+position = Vector2(7384, -470)
+
+[node name="Coin91" parent="Coins" unique_id=1494156128 instance=ExtResource("34_js0lu")]
+position = Vector2(7400, -470)
+
+[node name="Coin92" parent="Coins" unique_id=601993797 instance=ExtResource("34_js0lu")]
+position = Vector2(7324, -596)
+
+[node name="Coin93" parent="Coins" unique_id=1747329351 instance=ExtResource("34_js0lu")]
+position = Vector2(7324, -583)
+
+[node name="Coin94" parent="Coins" unique_id=732759809 instance=ExtResource("34_js0lu")]
+position = Vector2(7310, -583)
+
+[node name="Coin95" parent="Coins" unique_id=2048135337 instance=ExtResource("34_js0lu")]
+position = Vector2(7338, -583)
