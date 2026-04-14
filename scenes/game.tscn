@@ -33,6 +33,7 @@
 [ext_resource type="PackedScene" uid="uid://tdye4qcbrp01" path="res://scenes/boss_king.tscn" id="27_v2yb1"]
 [ext_resource type="PackedScene" uid="uid://b8tt7fuqufcrx" path="res://scenes/demon_flipped.tscn" id="31_qouja"]
 [ext_resource type="PackedScene" uid="uid://d1rmgl5vpy3k" path="res://scenes/goblin_flipped.tscn" id="31_wljb1"]
+[ext_resource type="PackedScene" uid="uid://bmbvcfkxfbhoq" path="res://scenes/coin.tscn" id="34_js0lu"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("9_vtaks")
@@ -2883,3 +2884,14 @@ scale = Vector2(0.08979036, -2.181312)
 [node name="Lava" parent="Killzone2" unique_id=27190159 instance=ExtResource("27_qnb83")]
 position = Vector2(5511.0005, -674)
 scale = Vector2(0.47996092, 1)
+
+[node name="Coins" type="Node" parent="." unique_id=620506317]
+
+[node name="Coin" parent="Coins" unique_id=2119117001 instance=ExtResource("34_js0lu")]
+position = Vector2(408, 79)
+
+[node name="Coin2" parent="Coins" unique_id=1403715943 instance=ExtResource("34_js0lu")]
+position = Vector2(345, 44)
+
+[node name="Coin3" parent="Coins" unique_id=743796719 instance=ExtResource("34_js0lu")]
+position = Vector2(284, 14)
