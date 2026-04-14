@@ -223,3 +223,9 @@ vertical_alignment = 1
 autowrap_mode = 2
 
 [node name="Interactable" parent="." unique_id=1542258156 instance=ExtResource("5_mwpa5")]
+
+[node name="Timer" type="Timer" parent="." unique_id=29018181]
+wait_time = 0.6
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

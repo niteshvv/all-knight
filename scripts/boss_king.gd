@@ -11,17 +11,36 @@ var direction = 1
 @onready var label: Label = $Label
 @onready var interactable: Area2D = $Interactable
 @onready var secret_label: Label = $"../Label/secret_label"
+@onready var tilemap: TileMapLayer = $"../TileMapLayer_mid"
+@onready var timer: Timer = $Timer
 
 var is_dead = false
 var can_die = true
 var is_idle = true
 var hit = 0
 
+var conditional_tiles = {}
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	interactable.interacted.connect(_on_interacted)
 	killzone.set_deferred("monitoring", false)
 	killzone.set_deferred("monitorable", false)
+	
+	for cell in tilemap.get_used_cells():
+		var tile_data = tilemap.get_cell_tile_data(cell)
+		if tile_data == null:
+			continue
+
+		var condition = tile_data.get_custom_data("visible_when")
+
+		if condition == "alive":
+			conditional_tiles[cell] = {
+				"source_id": tilemap.get_cell_source_id(cell),
+				"atlas_coords": tilemap.get_cell_atlas_coords(cell)
+			}
+	
+	update_alive_tiles(false)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -51,8 +70,12 @@ func killed():
 		speed = speed + 30
 		label.visible = true
 		label.text = "Hey! That is my sword!"
+		update_alive_tiles(true)
 		is_idle = true
 		animated_sprite.play("hit")
+		if (hit == 1):
+			Engine.time_scale = 0.5
+			timer.start()
 		await animated_sprite.animation_finished
 		is_idle = false
 		killzone.set_deferred("monitoring", true)
@@ -62,6 +85,7 @@ func killed():
 		can_die = false
 		label.visible = false
 		secret_label.visible = true
+		update_alive_tiles(false)
 		animated_sprite.play("dead")
 		collision_shape.set_deferred("disabled", true)
 		killzone.set_deferred("monitoring", false)
@@ -69,5 +93,23 @@ func killed():
 		interactable.set_deferred("monitoring", false)
 		interactable.set_deferred("monitorable", false)
 	
+
+func _on_timer_timeout() -> void:
+	Engine.time_scale = 1
+
 func _can_die():
 	return can_die
+
+func update_alive_tiles(is_alive: bool):
+	for cell in conditional_tiles.keys():
+		if is_alive:
+			_restore_tile(cell)
+		else:
+			_hide_tile(cell)
+
+func _hide_tile(cell):
+	tilemap.set_cell(cell, -1)
+
+func _restore_tile(cell):
+	var data = conditional_tiles[cell]
+	tilemap.set_cell(cell, data.source_id, data.atlas_coords)
