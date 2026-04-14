@@ -5,7 +5,7 @@ extends AnimatedSprite2D
 @onready var tilemap_layer: TileMapLayer = $"../../../TileMapLayer_mid"
 @onready var player: CharacterBody2D = $"../.."
 
-var have_sword = false #toggle here if sword needed to test
+var have_sword = true #toggle here if sword needed to test
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

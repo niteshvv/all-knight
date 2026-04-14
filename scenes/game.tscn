@@ -1345,6 +1345,8 @@ texture = ExtResource("3_gee14")
 9:17/0 = 0
 10:17/0 = 0
 11:17/0 = 0
+11:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:17/0/custom_data_1 = "alive"
 0:18/0 = 0
 1:18/0 = 0
 2:18/0 = 0
@@ -1357,6 +1359,8 @@ texture = ExtResource("3_gee14")
 9:18/0 = 0
 10:18/0 = 0
 11:18/0 = 0
+11:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:18/0/custom_data_1 = "alive"
 0:19/0 = 0
 1:19/0 = 0
 2:19/0 = 0
@@ -1369,6 +1373,8 @@ texture = ExtResource("3_gee14")
 9:19/0 = 0
 10:19/0 = 0
 11:19/0 = 0
+11:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:19/0/custom_data_1 = "alive"
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ir15t"]
 texture = ExtResource("4_0tnpc")
@@ -2228,6 +2234,8 @@ texture = ExtResource("12_rysoc")
 physics_layer_0/collision_layer = 1
 custom_data_layer_0/name = "breakable"
 custom_data_layer_0/type = 1
+custom_data_layer_1/name = "tile_visible"
+custom_data_layer_1/type = 4
 sources/0 = SubResource("TileSetAtlasSource_dinhu")
 sources/1 = SubResource("TileSetAtlasSource_kvuet")
 sources/2 = SubResource("TileSetAtlasSource_trtic")
@@ -2407,7 +2415,7 @@ tile_set = SubResource("TileSet_rysoc")
 
 [node name="Player" parent="." unique_id=1775269958 instance=ExtResource("6_kvpfn")]
 z_index = 2
-position = Vector2(110, 114)
+position = Vector2(7441, -525)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1631209157]
 zoom = Vector2(4, 4)

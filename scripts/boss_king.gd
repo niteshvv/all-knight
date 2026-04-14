@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-const SPEED = 60
+var speed = 60
 var direction = 1
 
 @onready var raycast_right: RayCast2D = $RayCast2DRight
@@ -30,7 +30,7 @@ func _physics_process(delta: float) -> void:
 	if is_dead || is_idle:
 		return
 	animated_sprite.play("run")
-	position.x += SPEED * direction * delta
+	position.x += speed * direction * delta
 	
 	if raycast_right.is_colliding():
 		direction = -1
@@ -46,16 +46,18 @@ func _on_interacted():
 
 func killed():
 	
-	if hit == 0:
+	if hit >= 0 && hit <= 3:
 		hit+=1
+		speed = speed + 30
 		label.visible = true
 		label.text = "Hey! That is my sword!"
+		is_idle = true
 		animated_sprite.play("hit")
 		await animated_sprite.animation_finished
 		is_idle = false
 		killzone.set_deferred("monitoring", true)
 		killzone.set_deferred("monitorable", true)
-	elif hit > 0:
+	elif hit > 3:
 		is_dead = true
 		can_die = false
 		label.visible = false
