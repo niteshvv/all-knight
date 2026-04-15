@@ -15,9 +15,14 @@ run/main_scene="uid://esv2wu16cb6w"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[audio]
+
+buses/default_bus_layout="uid://xw8y68smd4ly"
+
 [autoload]
 
 GlobalScript="*uid://drt2317sgdrjx"
+Music="*uid://36rwptsou1ci"
 
 [global_group]
 

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://36rwptsou1ci"]
+
+[ext_resource type="AudioStream" uid="uid://cs5ilrq3ol5h3" path="res://assets/music/Week 1 - Retro Lounge MELODY.ogg" id="1_05ggv"]
+
+[node name="Music" type="AudioStreamPlayer" unique_id=1782414537]
+stream = ExtResource("1_05ggv")
+autoplay = true
+bus = &"Music"

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cs5ilrq3ol5h3"
+path="res://.godot/imported/Week 1 - Retro Lounge MELODY.ogg-dda35ed4decb6d518246bf2a949c7a1f.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/music/Week 1 - Retro Lounge MELODY.ogg"
+dest_files=["res://.godot/imported/Week 1 - Retro Lounge MELODY.ogg-dda35ed4decb6d518246bf2a949c7a1f.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

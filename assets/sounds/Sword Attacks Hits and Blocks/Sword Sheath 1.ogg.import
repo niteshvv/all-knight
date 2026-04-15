@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://2rco48b0woxe"
+path="res://.godot/imported/Sword Sheath 1.ogg-89b06c51686ec9a4911f7bc5dc4052ef.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/Sword Attacks Hits and Blocks/Sword Sheath 1.ogg"
+dest_files=["res://.godot/imported/Sword Sheath 1.ogg-89b06c51686ec9a4911f7bc5dc4052ef.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

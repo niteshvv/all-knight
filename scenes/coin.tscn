@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://4smwnepolqdu" path="res://scripts/coin.gd" id="1_i64fm"]
 [ext_resource type="Texture2D" uid="uid://btkpvywxwfidp" path="res://assets/sprites/fourSeasonsPlatformer_ [tileset, version 2.0]/objects_/coin_.png" id="2_11l1o"]
+[ext_resource type="AudioStream" uid="uid://vogvbpy00afm" path="res://assets/sounds/coin.wav" id="3_11l1o"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d14el"]
 atlas = ExtResource("2_11l1o")
@@ -108,5 +109,9 @@ autoplay = "default"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=607823977]
 shape = SubResource("CircleShape2D_rsyy1")
+
+[node name="PickUpSound" type="AudioStreamPlayer2D" parent="." unique_id=735617500]
+stream = ExtResource("3_11l1o")
+bus = &"SFX"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

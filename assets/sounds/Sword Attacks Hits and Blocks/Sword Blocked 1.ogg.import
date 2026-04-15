@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://e2ev0r0emig3"
+path="res://.godot/imported/Sword Blocked 1.ogg-88629a09c056cac6cdba397ff4ad84de.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/Sword Attacks Hits and Blocks/Sword Blocked 1.ogg"
+dest_files=["res://.godot/imported/Sword Blocked 1.ogg-88629a09c056cac6cdba397ff4ad84de.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

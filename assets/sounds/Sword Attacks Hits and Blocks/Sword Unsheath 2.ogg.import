@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dsg1xdily0xrh"
+path="res://.godot/imported/Sword Unsheath 2.ogg-87d408be938c488c2c10793340f09de3.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/Sword Attacks Hits and Blocks/Sword Unsheath 2.ogg"
+dest_files=["res://.godot/imported/Sword Unsheath 2.ogg-87d408be938c488c2c10793340f09de3.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://y4w215hjcid1"
+path="res://.godot/imported/chop 4.ogg-af510f39d997e960bfb705193929b3de.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/Chopping and Mining/chop 4.ogg"
+dest_files=["res://.godot/imported/chop 4.ogg-af510f39d997e960bfb705193929b3de.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
