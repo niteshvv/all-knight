@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://li1qu4cifgxo"]
+
+[ext_resource type="AudioStream" uid="uid://cu17yymbm14yq" path="res://assets/music/Victory.mp3" id="1_3kerc"]
+
+[node name="VictoryMusic" type="AudioStreamPlayer" unique_id=1256771963]
+stream = ExtResource("1_3kerc")
+bus = &"SFX"

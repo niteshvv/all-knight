@@ -89,13 +89,15 @@ func killed():
 		secret_label.visible = true
 		update_alive_tiles(false)
 		animated_sprite.play("dead")
-		BossFightMusic.stop()
-		Music.play()
 		collision_shape.set_deferred("disabled", true)
 		killzone.set_deferred("monitoring", false)
 		killzone.set_deferred("monitorable", false)
 		interactable.set_deferred("monitoring", false)
 		interactable.set_deferred("monitorable", false)
+		BossFightMusic.stop()
+		VictoryMusic.play()
+		await VictoryMusic.finished
+		Music.play()
 	
 
 func _on_timer_timeout() -> void:
