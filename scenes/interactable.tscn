@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dkr6hq7sie10u"]
 
 [ext_resource type="Script" uid="uid://cq75e2e2ytbnk" path="res://scripts/interactable.gd" id="1_56v82"]
+[ext_resource type="AudioStream" uid="uid://cwgcxyy6bm2pr" path="res://assets/sounds/Piano_Ui (2).wav" id="2_ij5l6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ij5l6"]
 size = Vector2(42, 12)
@@ -12,6 +13,10 @@ script = ExtResource("1_56v82")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1550023897]
 position = Vector2(0, 4)
 shape = SubResource("RectangleShape2D_ij5l6")
+
+[node name="InteractSound" type="AudioStreamPlayer2D" parent="." unique_id=216217323]
+stream = ExtResource("2_ij5l6")
+bus = &"SFX"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]
