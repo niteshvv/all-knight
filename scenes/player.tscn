@@ -5,6 +5,9 @@
 [ext_resource type="Script" uid="uid://cbxhoxpr3l2g" path="res://scripts/sword_weapon.gd" id="3_dqkch"]
 [ext_resource type="Texture2D" uid="uid://cu3c1edhxv3kq" path="res://assets/sprites/camelot_ [version 1.0]/excalibur_.png" id="3_qhqgy"]
 [ext_resource type="AudioStream" uid="uid://dlmjglrsgmxde" path="res://assets/sounds/hurt.wav" id="5_qlg0r"]
+[ext_resource type="AudioStream" uid="uid://c0spkscdi31m0" path="res://assets/sounds/Sword Attacks Hits and Blocks/Sword Attack 2.ogg" id="5_tuyoq"]
+[ext_resource type="AudioStream" uid="uid://dfkn16ybmj0m1" path="res://assets/sounds/Sword Attacks Hits and Blocks/Sword Impact Hit 1.ogg" id="6_smehm"]
+[ext_resource type="AudioStream" uid="uid://cqnufi418e2vl" path="res://assets/sounds/Chopping and Mining/mine 5.ogg" id="7_ur7pv"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_a8ls1"]
 atlas = ExtResource("2_g2els")
@@ -310,6 +313,18 @@ shape = SubResource("CapsuleShape2D_a38lo")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="SwordWeapon/AnimatedSprite2D" unique_id=1534059810]
 libraries/ = SubResource("AnimationLibrary_tuyoq")
+
+[node name="SlashSound" type="AudioStreamPlayer2D" parent="SwordWeapon" unique_id=548723252]
+stream = ExtResource("5_tuyoq")
+bus = &"SFX"
+
+[node name="KillSound" type="AudioStreamPlayer2D" parent="SwordWeapon" unique_id=1948203377]
+stream = ExtResource("6_smehm")
+bus = &"SFX"
+
+[node name="BreakSound" type="AudioStreamPlayer2D" parent="SwordWeapon" unique_id=703601527]
+stream = ExtResource("7_ur7pv")
+bus = &"SFX"
 
 [node name="SwordPosRight" type="Marker2D" parent="." unique_id=412684457]
 position = Vector2(11, 6)

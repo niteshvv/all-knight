@@ -4,6 +4,9 @@ extends AnimatedSprite2D
 @onready var collision_shape: CollisionShape2D = $Area2D/CollisionShape2D
 @onready var tilemap_layer: TileMapLayer = $"../../../TileMapLayer_mid"
 @onready var player: CharacterBody2D = $"../.."
+@onready var slash_sound: AudioStreamPlayer2D = $"../SlashSound"
+@onready var kill_sound: AudioStreamPlayer2D = $"../KillSound"
+@onready var break_sound: AudioStreamPlayer2D = $"../BreakSound"
 
 var have_sword = false #toggle here if sword needed to test
 
@@ -16,6 +19,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("sword") && have_sword:
+		slash_sound.play()
 		visible = true
 		collision_shape.disabled = false
 		animation_player.play("slash_right")
@@ -33,6 +37,7 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 	
 func kill_enemy(body):
 	if body.is_in_group("Attackable") && body._can_die():
+		kill_sound.play()
 		body.killed()
 
 func try_break_tile(hit_position: Vector2):
@@ -41,4 +46,5 @@ func try_break_tile(hit_position: Vector2):
 	
 	var tile_data = tilemap_layer.get_cell_tile_data(coords)
 	if tile_data and tile_data.get_custom_data("breakable"):
+		break_sound.play()
 		tilemap_layer.set_cell(coords, -1)
