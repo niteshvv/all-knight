@@ -8,7 +8,7 @@ extends AnimatedSprite2D
 @onready var kill_sound: AudioStreamPlayer2D = $"../KillSound"
 @onready var break_sound: AudioStreamPlayer2D = $"../BreakSound"
 
-var have_sword = false #toggle here if sword needed to test
+var have_sword = true #toggle here if sword needed to test
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
