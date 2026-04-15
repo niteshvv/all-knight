@@ -3147,15 +3147,3 @@ position = Vector2(7384, -470)
 
 [node name="Coin91" parent="Coins" unique_id=1494156128 instance=ExtResource("34_js0lu")]
 position = Vector2(7400, -470)
-
-[node name="Coin92" parent="Coins" unique_id=601993797 instance=ExtResource("34_js0lu")]
-position = Vector2(7324, -596)
-
-[node name="Coin93" parent="Coins" unique_id=1747329351 instance=ExtResource("34_js0lu")]
-position = Vector2(7324, -583)
-
-[node name="Coin94" parent="Coins" unique_id=732759809 instance=ExtResource("34_js0lu")]
-position = Vector2(7310, -583)
-
-[node name="Coin95" parent="Coins" unique_id=2048135337 instance=ExtResource("34_js0lu")]
-position = Vector2(7338, -583)
