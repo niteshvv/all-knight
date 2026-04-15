@@ -8,6 +8,7 @@ const JUMP_VELOCITY = -300.0
 @onready var sword_pos_right: Marker2D = $SwordPosRight
 @onready var sword_pos_left: Marker2D = $SwordPosLeft
 @onready var sword_collision: CollisionShape2D = $SwordWeapon/AnimatedSprite2D/Area2D/CollisionShape2D
+@onready var dead_sound: AudioStreamPlayer2D = $DeadSound
 
 
 var is_dead = false
@@ -67,6 +68,7 @@ func _dead():
 	is_dead = true
 	can_die = false
 	animated_sprite.play("dead")
+	dead_sound.play()
 
 func _is_alive():
 	is_dead = false

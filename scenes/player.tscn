@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://bnla20dsg2w1m" path="res://assets/sprites/camelot_ [version 1.0]/mordred_.png" id="2_g2els"]
 [ext_resource type="Script" uid="uid://cbxhoxpr3l2g" path="res://scripts/sword_weapon.gd" id="3_dqkch"]
 [ext_resource type="Texture2D" uid="uid://cu3c1edhxv3kq" path="res://assets/sprites/camelot_ [version 1.0]/excalibur_.png" id="3_qhqgy"]
+[ext_resource type="AudioStream" uid="uid://dlmjglrsgmxde" path="res://assets/sounds/hurt.wav" id="5_qlg0r"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_a8ls1"]
 atlas = ExtResource("2_g2els")
@@ -315,6 +316,10 @@ position = Vector2(11, 6)
 
 [node name="SwordPosLeft" type="Marker2D" parent="." unique_id=2118796088]
 position = Vector2(-11, 6)
+
+[node name="DeadSound" type="AudioStreamPlayer2D" parent="." unique_id=500146764]
+stream = ExtResource("5_qlg0r")
+bus = &"SFX"
 
 [connection signal="area_entered" from="SwordWeapon/AnimatedSprite2D/Area2D" to="SwordWeapon/AnimatedSprite2D" method="_on_area_2d_area_entered"]
 [connection signal="body_entered" from="SwordWeapon/AnimatedSprite2D/Area2D" to="SwordWeapon/AnimatedSprite2D" method="_on_area_2d_body_entered"]
