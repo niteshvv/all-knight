@@ -23,6 +23,7 @@ buses/default_bus_layout="uid://xw8y68smd4ly"
 
 GlobalScript="*uid://drt2317sgdrjx"
 Music="*uid://36rwptsou1ci"
+BossFightMusic="*uid://bp7q7ycj3xdjv"
 
 [global_group]
 

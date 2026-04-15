@@ -13,7 +13,6 @@ var direction = 1
 @onready var secret_label: Label = $"../Label/secret_label"
 @onready var tilemap: TileMapLayer = $"../TileMapLayer_mid"
 @onready var timer: Timer = $Timer
-@onready var boss_music: AudioStreamPlayer2D = $BossFightMusic
 
 var is_dead = false
 var can_die = true
@@ -69,7 +68,7 @@ func killed():
 	if hit >= 0 && hit <= 3:
 		hit+=1
 		Music.stop()
-		boss_music.play()
+		BossFightMusic.play()
 		speed = speed + 30
 		label.visible = true
 		label.text = "Hey! That is my sword!"
@@ -90,7 +89,7 @@ func killed():
 		secret_label.visible = true
 		update_alive_tiles(false)
 		animated_sprite.play("dead")
-		boss_music.stop()
+		BossFightMusic.stop()
 		Music.play()
 		collision_shape.set_deferred("disabled", true)
 		killzone.set_deferred("monitoring", false)

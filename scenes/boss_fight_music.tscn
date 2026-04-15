@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bp7q7ycj3xdjv"]
+
+[ext_resource type="AudioStream" uid="uid://c658mbat035g8" path="res://assets/music/Action 1 (Loop).mp3" id="1_cir1y"]
+
+[node name="BossFightMusic" type="AudioStreamPlayer" unique_id=1568197293]
+stream = ExtResource("1_cir1y")
+bus = &"SFX"
