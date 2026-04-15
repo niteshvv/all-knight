@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cqrpysn2u55ti" path="res://scripts/sword_pickup.gd" id="1_n355p"]
 [ext_resource type="Texture2D" uid="uid://cu3c1edhxv3kq" path="res://assets/sprites/camelot_ [version 1.0]/excalibur_.png" id="1_ycbs3"]
+[ext_resource type="AudioStream" uid="uid://bx4lp43sjg7lh" path="res://assets/sounds/Sword Attacks Hits and Blocks/Sword Unsheath 1.ogg" id="3_s4ec8"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_n355p"]
 atlas = ExtResource("1_ycbs3")
@@ -30,6 +31,10 @@ sprite_frames = SubResource("SpriteFrames_s4ec8")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=620125126]
 shape = SubResource("RectangleShape2D_k5whp")
+
+[node name="Pickup" type="AudioStreamPlayer2D" parent="." unique_id=1009925807]
+stream = ExtResource("3_s4ec8")
+bus = &"SFX"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]
