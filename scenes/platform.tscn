@@ -6,6 +6,7 @@
 size = Vector2(28, 8)
 
 [node name="Platform" type="AnimatableBody2D" unique_id=1316084414]
+z_index = 1
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2110919486]
 texture = ExtResource("1_ba0x2")

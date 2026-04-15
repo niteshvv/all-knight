@@ -2429,19 +2429,15 @@ position_smoothing_enabled = true
 [node name="Platform" type="Node" parent="." unique_id=1983173697]
 
 [node name="Platform" parent="Platform" unique_id=1316084414 instance=ExtResource("11_kvpfn")]
-z_index = 1
 position = Vector2(408, 90)
 
 [node name="Platform2" parent="Platform" unique_id=771112355 instance=ExtResource("11_kvpfn")]
-z_index = 1
 position = Vector2(345, 55)
 
 [node name="Platform3" parent="Platform" unique_id=1772179225 instance=ExtResource("11_kvpfn")]
-z_index = 1
 position = Vector2(284, 25)
 
 [node name="Platform4" parent="Platform" unique_id=127255353 instance=ExtResource("11_kvpfn")]
-z_index = 1
 position = Vector2(849, -107)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Platform/Platform4" unique_id=2090217927]
@@ -2449,7 +2445,6 @@ libraries/ = SubResource("AnimationLibrary_e1j6l")
 autoplay = &"new_animation"
 
 [node name="Platform5" parent="Platform" unique_id=464307359 instance=ExtResource("11_kvpfn")]
-z_index = 1
 position = Vector2(2120, -217)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Platform/Platform5" unique_id=1098395442]
@@ -2457,7 +2452,6 @@ libraries/ = SubResource("AnimationLibrary_bhx41")
 autoplay = &"move"
 
 [node name="Platform6" parent="Platform" unique_id=65972127 instance=ExtResource("11_kvpfn")]
-z_index = 1
 position = Vector2(4199, -345)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Platform/Platform6" unique_id=184232239]
@@ -2465,27 +2459,21 @@ libraries/ = SubResource("AnimationLibrary_sww3w")
 autoplay = &"new_animation"
 
 [node name="Platform7" parent="Platform" unique_id=2108399310 instance=ExtResource("11_kvpfn")]
-z_index = 1
 position = Vector2(4431, -500)
 
 [node name="Platform8" parent="Platform" unique_id=1650669399 instance=ExtResource("11_kvpfn")]
-z_index = 1
 position = Vector2(4385, -533)
 
 [node name="Platform9" parent="Platform" unique_id=1424030603 instance=ExtResource("11_kvpfn")]
-z_index = 1
 position = Vector2(4431, -565)
 
 [node name="Platform10" parent="Platform" unique_id=406494737 instance=ExtResource("11_kvpfn")]
-z_index = 1
 position = Vector2(4385, -599)
 
 [node name="Platform11" parent="Platform" unique_id=1033912838 instance=ExtResource("11_kvpfn")]
-z_index = 1
 position = Vector2(4431, -631)
 
 [node name="Platform12" parent="Platform" unique_id=740731145 instance=ExtResource("11_kvpfn")]
-z_index = 1
 position = Vector2(4385, -663)
 
 [node name="Platform13" parent="Platform" unique_id=215242312 instance=ExtResource("11_kvpfn")]
