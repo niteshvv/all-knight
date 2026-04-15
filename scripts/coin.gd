@@ -13,9 +13,8 @@ func _on_body_entered(body: Node2D) -> void:
 	
 	collected = true
 	
+	pickup_sound.play()
 	animated_sprite.visible = false
 	collision_shape.disabled = true
-	pickup_sound.play()
-	
 	await pickup_sound.finished
 	queue_free()
