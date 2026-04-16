@@ -15,7 +15,7 @@ func _on_body_entered(body: Node2D) -> void:
 	collected = true
 	
 	pickup_sound.play()
-	game_manager.add_point()
+	game_manager.add_coins()
 	animated_sprite.visible = false
 	collision_shape.disabled = true
 	await pickup_sound.finished
