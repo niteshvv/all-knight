@@ -14,3 +14,15 @@ func add_coins():
 func killed_enemy():
 	score+=500
 	score_hud.text = "Score: "+str(score)
+	
+func freed_knight():
+	score+=500
+	score_hud.text = "Score: "+str(score)
+
+func freed_prince():
+	score+=1000
+	score_hud.text = "Score: "+str(score)
+
+func killed_boss():
+	score+=1000
+	score_hud.text = "Score: "+str(score)

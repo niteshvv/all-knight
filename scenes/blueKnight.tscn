@@ -48,7 +48,7 @@ radius = 5.0
 bg_color = Color(18.892157, 18.892157, 18.892157, 0.70980394)
 border_blend = true
 
-[node name="BlueKnight" type="Area2D" unique_id=353091174]
+[node name="BlueKnight" type="Area2D" unique_id=353091174 groups=["Knights"]]
 script = ExtResource("1_ej6cb")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=951695937]

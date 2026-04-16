@@ -30,6 +30,8 @@ VictoryMusic="*uid://li1qu4cifgxo"
 
 Player=""
 Attackable=""
+Knights=""
+Prince=""
 
 [input]
 

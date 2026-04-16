@@ -13,6 +13,7 @@ var direction = 1
 @onready var secret_label: Label = $"../Label/secret_label"
 @onready var tilemap: TileMapLayer = $"../TileMapLayer_mid"
 @onready var timer: Timer = $Timer
+@onready var game_manager: Node = %GameManager
 
 var is_dead = false
 var can_die = true
@@ -65,7 +66,7 @@ func _on_interacted():
 
 func killed():
 	
-	if hit >= 0 && hit <= 3:
+	if hit >= 0 && hit <= 2:
 		hit+=1
 		Music.stop()
 		BossFightMusic.play()
@@ -82,12 +83,13 @@ func killed():
 		is_idle = false
 		killzone.set_deferred("monitoring", true)
 		killzone.set_deferred("monitorable", true)
-	elif hit > 3:
+	elif hit > 2:
 		is_dead = true
 		can_die = false
 		label.visible = false
 		secret_label.visible = true
 		update_alive_tiles(false)
+		game_manager.killed_boss()
 		animated_sprite.play("dead")
 		collision_shape.set_deferred("disabled", true)
 		killzone.set_deferred("monitoring", false)
