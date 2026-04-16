@@ -36,6 +36,7 @@
 [ext_resource type="PackedScene" uid="uid://d1rmgl5vpy3k" path="res://scenes/goblin_flipped.tscn" id="31_wljb1"]
 [ext_resource type="PackedScene" uid="uid://bmbvcfkxfbhoq" path="res://scenes/coin.tscn" id="34_js0lu"]
 [ext_resource type="PackedScene" uid="uid://dbxjb4vec4mw" path="res://scenes/coins_hud.tscn" id="35_gxtfn"]
+[ext_resource type="PackedScene" uid="uid://c8mooqqs7et45" path="res://scenes/score_hud.tscn" id="37_02fa5"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("9_vtaks")
@@ -3171,4 +3172,23 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="CoinsHud" parent="CanvasLayer/Control/HBoxContainer" unique_id=100537549 instance=ExtResource("35_gxtfn")]
+layout_mode = 2
+
+[node name="Control2" type="Control" parent="CanvasLayer" unique_id=703346117]
+layout_mode = 3
+anchor_left = 0.45
+anchor_top = 0.05
+anchor_right = 0.5
+anchor_bottom = 0.05
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 40.0
+grow_horizontal = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Control2" unique_id=317498379]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ScoreHud" parent="CanvasLayer/Control2/HBoxContainer" unique_id=794099763 instance=ExtResource("37_02fa5")]
 layout_mode = 2

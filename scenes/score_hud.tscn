@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://c8mooqqs7et45"]
+
+[ext_resource type="FontFile" uid="uid://dl76m0lfjy0y8" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="1_sv1vk"]
+
+[node name="ScoreHud" type="Control" unique_id=100537549]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="." unique_id=599840805]
+layout_mode = 0
+offset_left = -168.0
+offset_top = -25.0
+offset_right = 200.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_sv1vk")
+theme_override_font_sizes/font_size = 24
+text = "Score: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
