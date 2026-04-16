@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bfakuwyjdm28h"]
+
+[ext_resource type="Texture2D" uid="uid://qbdsqs1dm0u4" path="res://assets/sprites/fourSeasonsPlatformer_ [tileset, version 2.0]/objects_/items_.png" id="1_3syyo"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3syyo"]
+atlas = ExtResource("1_3syyo")
+region = Rect2(32, 32, 17, 16)
+
+[node name="Lives" type="Control" unique_id=1551405545]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=135494981]
+layout_mode = 0
+offset_left = -7.0
+offset_top = -4.0
+offset_right = 47.0
+offset_bottom = 44.0
+texture = SubResource("AtlasTexture_3syyo")
