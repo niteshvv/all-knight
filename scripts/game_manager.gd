@@ -10,3 +10,7 @@ func add_coins():
 	score+=200
 	coins_hud.text = str(coins_count)
 	score_hud.text = "Score: "+str(score)
+	
+func killed_enemy():
+	score+=500
+	score_hud.text = "Score: "+str(score)

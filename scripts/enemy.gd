@@ -8,6 +8,7 @@ var direction = 1
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var killzone: Area2D = $Killzone
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
+@onready var game_manager: Node = %GameManager
 
 var is_dead = false
 var can_die = true
@@ -39,6 +40,7 @@ func _physics_process(delta: float) -> void:
 func killed():
 	is_dead = true
 	can_die = false
+	game_manager.killed_enemy()
 	animated_sprite.play("dead")
 	collision_shape.set_deferred("disabled", true)
 	killzone.set_deferred("monitoring", false)
