@@ -7,10 +7,14 @@ var lives = 5
 @onready var coins_hud: Label = $"../CanvasLayer/Control/HBoxContainer/CoinsHud/Label"
 @onready var score_hud: Label = $"../CanvasLayer/Control2/HBoxContainer/ScoreHud/Label"
 @onready var hearts_container: HBoxContainer = $"../CanvasLayer/Control3/HBoxContainer"
+@onready var coins_points: Label = $coins_points
 
 func _ready():
 	update_score()
 	update_coins()
+	
+func _process(delta: float) -> void:
+	coins_points.text = "You've collected "+ str(coins_count) +" coins\nand scored "+ str(score) +" points"
 
 func update_score():
 	score_hud.text = "Score: " + str(score)

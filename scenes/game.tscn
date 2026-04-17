@@ -2423,9 +2423,9 @@ unique_name_in_owner = true
 script = ExtResource("1_twgab")
 
 [node name="coins_points" type="Label" parent="GameManager" unique_id=907646790]
-offset_left = 9067.0
+offset_left = 9019.0
 offset_top = -806.0
-offset_right = 9221.0
+offset_right = 9269.0
 offset_bottom = -783.0
 theme_override_colors/font_color = Color(0.039215688, 0.59607846, 0.84705883, 1)
 theme_override_fonts/font = ExtResource("12_dinhu")
