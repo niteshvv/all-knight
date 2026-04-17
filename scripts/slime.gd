@@ -9,6 +9,7 @@ var kill_count = 0
 @onready var lol_label: Label = $"../Label/lol_label"
 @onready var sorry_label: Label = $"../Label/sorry_label"
 @onready var killzone: Area2D = $Killzone
+@onready var game_manager: Node = %GameManager
 
 func _ready() -> void:
 	killzone.killed_by_slime.connect(_on_kill)
@@ -29,5 +30,7 @@ func _on_kill():
 	kill_count += 1
 	lol_label.text = "lol, you don't have a sword yet"
 	sorry_label.visible = true
-	if kill_count > 1:
+	if kill_count == 1:
+		game_manager.add_life()
+	elif kill_count > 1:
 		sorry_label.text = "That one's not on me.\nBye bye life"

@@ -2,8 +2,11 @@ extends Node
 
 var coins_count = 0
 var score = 0
+var lives = 5
+
 @onready var coins_hud: Label = $"../CanvasLayer/Control/HBoxContainer/CoinsHud/Label"
 @onready var score_hud: Label = $"../CanvasLayer/Control2/HBoxContainer/ScoreHud/Label"
+@onready var hearts_container: HBoxContainer = $"../CanvasLayer/Control3/HBoxContainer"
 
 func _ready():
 	update_score()
@@ -14,6 +17,14 @@ func update_score():
 
 func update_coins():
 	coins_hud.text = str(coins_count)
+	
+func player_killed():
+	lives-=lives
+	hearts_container.remove_heart()
+
+func add_life():
+	lives+=lives
+	hearts_container.add_heart()
 	
 func add_score(amount: int):
 	score += amount
