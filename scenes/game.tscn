@@ -39,6 +39,7 @@
 [ext_resource type="PackedScene" uid="uid://c8mooqqs7et45" path="res://scenes/score_hud.tscn" id="37_02fa5"]
 [ext_resource type="Script" uid="uid://ldylbjn288d8" path="res://scripts/lives_box.gd" id="38_7025r"]
 [ext_resource type="PackedScene" uid="uid://bfakuwyjdm28h" path="res://scenes/lives.tscn" id="39_m4url"]
+[ext_resource type="Script" uid="uid://cf5c54ek1yny0" path="res://scripts/canvas_off.gd" id="40_m4url"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("9_vtaks")
@@ -2413,6 +2414,8 @@ _data = {
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_ssvqc"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8ool0"]
+
 [node name="Game" type="Node2D" unique_id=164989430]
 
 [node name="GameManager" type="Node" parent="." unique_id=534077092]
@@ -3279,3 +3282,14 @@ script = ExtResource("38_7025r")
 
 [node name="Lives" parent="CanvasLayer/Control3/HBoxContainer" unique_id=1551405545 instance=ExtResource("39_m4url")]
 layout_mode = 2
+
+[node name="CanvasOff" type="Area2D" parent="." unique_id=67715338]
+position = Vector2(8861, -776)
+scale = Vector2(0.16003919, 13.2)
+collision_mask = 2
+script = ExtResource("40_m4url")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasOff" unique_id=327049422]
+shape = SubResource("RectangleShape2D_8ool0")
+
+[connection signal="body_entered" from="CanvasOff" to="CanvasOff" method="_on_body_entered"]
