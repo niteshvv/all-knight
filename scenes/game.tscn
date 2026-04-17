@@ -37,6 +37,8 @@
 [ext_resource type="PackedScene" uid="uid://bmbvcfkxfbhoq" path="res://scenes/coin.tscn" id="34_js0lu"]
 [ext_resource type="PackedScene" uid="uid://dbxjb4vec4mw" path="res://scenes/coins_hud.tscn" id="35_gxtfn"]
 [ext_resource type="PackedScene" uid="uid://c8mooqqs7et45" path="res://scenes/score_hud.tscn" id="37_02fa5"]
+[ext_resource type="Script" uid="uid://ldylbjn288d8" path="res://scripts/lives_box.gd" id="38_7025r"]
+[ext_resource type="PackedScene" uid="uid://bfakuwyjdm28h" path="res://scenes/lives.tscn" id="39_m4url"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("9_vtaks")
@@ -3176,7 +3178,7 @@ layout_mode = 2
 
 [node name="Control2" type="Control" parent="CanvasLayer" unique_id=703346117]
 layout_mode = 3
-anchor_left = 0.45
+anchor_left = 0.5
 anchor_top = 0.05
 anchor_right = 0.5
 anchor_bottom = 0.05
@@ -3191,4 +3193,24 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="ScoreHud" parent="CanvasLayer/Control2/HBoxContainer" unique_id=794099763 instance=ExtResource("37_02fa5")]
+layout_mode = 2
+
+[node name="Control3" type="Control" parent="CanvasLayer" unique_id=339090287]
+layout_mode = 3
+anchor_left = 0.8
+anchor_right = 1.0
+offset_left = -40.399963
+offset_top = 14.0
+offset_right = -0.39990234
+offset_bottom = 54.0
+grow_horizontal = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Control3" unique_id=1429774108]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/separation = 48
+script = ExtResource("38_7025r")
+
+[node name="Lives" parent="CanvasLayer/Control3/HBoxContainer" unique_id=1551405545 instance=ExtResource("39_m4url")]
 layout_mode = 2
