@@ -2444,7 +2444,7 @@ tile_set = SubResource("TileSet_rysoc")
 
 [node name="Player" parent="." unique_id=1775269958 instance=ExtResource("6_kvpfn")]
 z_index = 2
-position = Vector2(8073, -765)
+position = Vector2(107, 113)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1631209157]
 zoom = Vector2(4, 4)
@@ -2696,7 +2696,7 @@ theme_override_colors/font_color = Color(0.039215688, 0.59607846, 0.84705883, 1)
 theme_override_fonts/font = ExtResource("12_dinhu")
 theme_override_font_sizes/font_size = 8
 text = "You've reached the 
-end of the game"
+end of this level"
 horizontal_alignment = 1
 
 [node name="Label18" type="Label" parent="Label" unique_id=374406658]
