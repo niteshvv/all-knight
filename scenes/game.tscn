@@ -2560,10 +2560,10 @@ text = "Press 'E' to interact"
 horizontal_alignment = 1
 
 [node name="Label5" type="Label" parent="Label" unique_id=431780607]
-offset_left = 455.0
-offset_top = -192.0
-offset_right = 599.0
-offset_bottom = -169.0
+offset_left = 457.0
+offset_top = -185.0
+offset_right = 601.0
+offset_bottom = -162.0
 theme_override_colors/font_color = Color(0.12941177, 0.2901961, 0.654902, 1)
 theme_override_fonts/font = ExtResource("12_dinhu")
 theme_override_font_sizes/font_size = 8
@@ -2595,9 +2595,9 @@ horizontal_alignment = 1
 
 [node name="Label8" type="Label" parent="Label" unique_id=1494371125]
 offset_left = 2765.0
-offset_top = -282.0
+offset_top = -268.0
 offset_right = 2909.0
-offset_bottom = -259.0
+offset_bottom = -245.0
 theme_override_colors/font_color = Color(0.12941177, 0.2901961, 0.654902, 1)
 theme_override_fonts/font = ExtResource("12_dinhu")
 theme_override_font_sizes/font_size = 8
@@ -2606,21 +2606,21 @@ horizontal_alignment = 1
 
 [node name="Label9" type="Label" parent="Label" unique_id=600611260]
 offset_left = 3516.0
-offset_top = -333.0
+offset_top = -326.0
 offset_right = 3669.0
-offset_bottom = -310.0
+offset_bottom = -303.0
 theme_override_colors/font_color = Color(0.12941177, 0.2901961, 0.654902, 1)
 theme_override_fonts/font = ExtResource("12_dinhu")
 theme_override_font_sizes/font_size = 8
-text = "Maybe free the knight.
+text = "Maybe free the knights.
 Maybe not"
 horizontal_alignment = 1
 
 [node name="Label10" type="Label" parent="Label" unique_id=870005547]
 offset_left = 4103.0
-offset_top = -378.0
+offset_top = -372.0
 offset_right = 4247.0
-offset_bottom = -355.0
+offset_bottom = -349.0
 theme_override_colors/font_color = Color(0.12941177, 0.2901961, 0.654902, 1)
 theme_override_fonts/font = ExtResource("12_dinhu")
 theme_override_font_sizes/font_size = 8
@@ -2641,9 +2641,9 @@ horizontal_alignment = 1
 
 [node name="Label11" type="Label" parent="Label" unique_id=1979629097]
 offset_left = 4957.0
-offset_top = -762.0
+offset_top = -752.0
 offset_right = 5101.0
-offset_bottom = -739.0
+offset_bottom = -729.0
 theme_override_colors/font_color = Color(0.039215688, 0.59607846, 0.84705883, 1)
 theme_override_fonts/font = ExtResource("12_dinhu")
 theme_override_font_sizes/font_size = 8
@@ -2653,9 +2653,9 @@ horizontal_alignment = 1
 
 [node name="Label12" type="Label" parent="Label" unique_id=162218370]
 offset_left = 6158.0
-offset_top = -866.0
+offset_top = -859.0
 offset_right = 6302.0
-offset_bottom = -843.0
+offset_bottom = -836.0
 theme_override_colors/font_color = Color(0.039215688, 0.59607846, 0.84705883, 1)
 theme_override_fonts/font = ExtResource("12_dinhu")
 theme_override_font_sizes/font_size = 8
@@ -2761,9 +2761,9 @@ horizontal_alignment = 1
 
 [node name="lol_label" type="Label" parent="Label" unique_id=1728608939]
 offset_left = 1399.0
-offset_top = -191.0
+offset_top = -185.0
 offset_right = 1543.0
-offset_bottom = -168.0
+offset_bottom = -162.0
 theme_override_colors/font_color = Color(0.12941177, 0.2901961, 0.654902, 1)
 theme_override_fonts/font = ExtResource("12_dinhu")
 theme_override_font_sizes/font_size = 8
