@@ -14,6 +14,7 @@ var direction = 1
 @onready var tilemap: TileMapLayer = $"../TileMapLayer_mid"
 @onready var timer: Timer = $Timer
 @onready var game_manager: Node = %GameManager
+@onready var anti_climate: Label = $"../Label/anti_climate"
 
 var is_dead = false
 var can_die = true
@@ -88,6 +89,7 @@ func killed():
 		can_die = false
 		label.visible = false
 		secret_label.visible = true
+		anti_climate.text = "That was intense!"
 		update_alive_tiles(false)
 		game_manager.killed_boss()
 		animated_sprite.play("dead")
