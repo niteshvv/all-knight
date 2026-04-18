@@ -2895,6 +2895,12 @@ position = Vector2(3824, -364)
 [node name="BlueKnight5" parent="NPC" unique_id=1596888772 instance=ExtResource("22_37s47")]
 position = Vector2(4464, -316)
 
+[node name="Man2" parent="NPC" unique_id=1089616183 instance=ExtResource("46_458eo")]
+position = Vector2(1975, -316)
+
+[node name="Wizard" parent="NPC" unique_id=1305230545 instance=ExtResource("47_h3rex")]
+position = Vector2(4601, -428)
+
 [node name="Enemy" type="Node" parent="." unique_id=1906872207]
 
 [node name="Goblin" parent="Enemy" unique_id=46840235 instance=ExtResource("23_bt5mj")]
@@ -3337,12 +3343,6 @@ position = Vector2(6264, -713)
 
 [node name="Heart2" parent="Hearts" unique_id=1404628902 instance=ExtResource("45_oaba0")]
 position = Vector2(7976, -679)
-
-[node name="Man" parent="." unique_id=1089616183 instance=ExtResource("46_458eo")]
-position = Vector2(1975, -316)
-
-[node name="Wizard" parent="." unique_id=1305230545 instance=ExtResource("47_h3rex")]
-position = Vector2(4601, -428)
 
 [connection signal="body_entered" from="CanvasOff" to="CanvasOff" method="_on_body_entered"]
 [connection signal="body_entered" from="Exit" to="Exit" method="_on_body_entered"]
