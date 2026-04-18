@@ -15,7 +15,7 @@ restart_button = NodePath("RestartButton")
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1834833037]
 offset_right = 1152.0
 offset_bottom = 654.0
-color = Color(0, 0, 0, 0.60784316)
+color = Color(0, 0, 0, 0.78431374)
 
 [node name="ResumeButton" type="Button" parent="CanvasLayer" unique_id=1404942271]
 offset_left = 477.0

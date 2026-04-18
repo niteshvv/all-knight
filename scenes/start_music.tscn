@@ -5,4 +5,4 @@
 [node name="StartMusic" type="AudioStreamPlayer" unique_id=27713535]
 stream = ExtResource("1_jwmn2")
 autoplay = true
-bus = &"Music"
+bus = &"SFX"
