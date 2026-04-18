@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://qbdsqs1dm0u4" path="res://assets/sprites/fourSeasonsPlatformer_ [tileset, version 2.0]/objects_/items_.png" id="1_v30as"]
 [ext_resource type="Script" uid="uid://b4ig8rk3dmwb0" path="res://scripts/heart.gd" id="1_ycbwg"]
+[ext_resource type="AudioStream" uid="uid://btef64e2epy3l" path="res://assets/sounds/Heart.wav" id="3_krgnv"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ycbwg"]
 radius = 4.0
@@ -17,5 +18,9 @@ region_rect = Rect2(32, 32, 16, 16)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1917489225]
 shape = SubResource("CircleShape2D_ycbwg")
+
+[node name="Heart" type="AudioStreamPlayer" parent="." unique_id=501267116]
+stream = ExtResource("3_krgnv")
+bus = &"SFX"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -64,6 +64,7 @@ func _physics_process(delta: float) -> void:
 
 func _on_interacted():
 	label.visible = !label.visible
+	Strange.play()
 
 func killed():
 	
