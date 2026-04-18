@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://vtxbpwqx3kgw"]
+
+[ext_resource type="Texture2D" uid="uid://qbdsqs1dm0u4" path="res://assets/sprites/fourSeasonsPlatformer_ [tileset, version 2.0]/objects_/items_.png" id="1_v30as"]
+[ext_resource type="Script" uid="uid://b4ig8rk3dmwb0" path="res://scripts/heart.gd" id="1_ycbwg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ycbwg"]
+radius = 4.0
+
+[node name="Heart" type="Area2D" unique_id=2136447606]
+collision_mask = 2
+script = ExtResource("1_ycbwg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2041882883]
+texture = ExtResource("1_v30as")
+region_enabled = true
+region_rect = Rect2(32, 32, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1917489225]
+shape = SubResource("CircleShape2D_ycbwg")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

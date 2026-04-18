@@ -44,6 +44,7 @@
 [ext_resource type="PackedScene" uid="uid://bfakuwyjdm28h" path="res://scenes/lives.tscn" id="39_m4url"]
 [ext_resource type="Script" uid="uid://cf5c54ek1yny0" path="res://scripts/canvas_off.gd" id="40_m4url"]
 [ext_resource type="Script" uid="uid://bgunj7irabe4w" path="res://scripts/exit.gd" id="43_05nbr"]
+[ext_resource type="PackedScene" uid="uid://vtxbpwqx3kgw" path="res://scenes/heart.tscn" id="45_oaba0"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("9_vtaks")
@@ -3332,6 +3333,9 @@ script = ExtResource("43_05nbr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Exit" unique_id=721498513]
 shape = SubResource("RectangleShape2D_8ool0")
+
+[node name="Heart" parent="." unique_id=2136447606 instance=ExtResource("45_oaba0")]
+position = Vector2(6264, -713)
 
 [connection signal="body_entered" from="CanvasOff" to="CanvasOff" method="_on_body_entered"]
 [connection signal="body_entered" from="Exit" to="Exit" method="_on_body_entered"]

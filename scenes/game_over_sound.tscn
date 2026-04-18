@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://ci7mdf45xt6o"]
+
+[ext_resource type="AudioStream" uid="uid://bp3qc4ipixnak" path="res://assets/music/Death.ogg" id="1_orqwv"]
+
+[node name="GameOver" type="AudioStreamPlayer" unique_id=1516288105]
+stream = ExtResource("1_orqwv")
+bus = &"SFX"

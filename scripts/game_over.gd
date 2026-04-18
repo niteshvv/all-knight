@@ -15,6 +15,7 @@ func show_game_over():
 	final_coins_label.text = "Coins: "+str(game_manager.get_coins())
 	final_score_label.text = "Score: "+str(game_manager.get_score())
 	get_tree().paused = true
+	GameOverSound.play()
 
 
 func _on_retry_button_pressed() -> void:
