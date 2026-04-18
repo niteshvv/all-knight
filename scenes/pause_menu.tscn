@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://s533nti6m0j3" path="res://scripts/pause_menu.gd" id="1_kukqi"]
 [ext_resource type="FontFile" uid="uid://dl76m0lfjy0y8" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="1_myx47"]
-[ext_resource type="FontFile" uid="uid://dlx6t7w6cytep" path="res://assets/fonts/PixelOperator8.ttf" id="2_kukqi"]
 
 [node name="PauseMenu" type="Node2D" unique_id=511760919]
 
@@ -43,17 +42,6 @@ offset_bottom = 605.0
 theme_override_fonts/font = ExtResource("1_myx47")
 theme_override_font_sizes/font_size = 24
 text = "Main Menu"
-
-[node name="Label" type="Label" parent="CanvasLayer" unique_id=1747716600]
-offset_left = 421.0
-offset_top = 123.0
-offset_right = 703.0
-offset_bottom = 212.0
-theme_override_fonts/font = ExtResource("2_kukqi")
-theme_override_font_sizes/font_size = 24
-text = "Why pause?"
-horizontal_alignment = 1
-vertical_alignment = 1
 
 [connection signal="pressed" from="CanvasLayer/ResumeButton" to="CanvasLayer" method="_on_resume_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/RestartButton" to="CanvasLayer" method="_on_restart_button_pressed"]
