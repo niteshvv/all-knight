@@ -8,6 +8,7 @@ var lives = 5
 @onready var score_hud: Label = $"../CanvasLayer/Control2/HBoxContainer/ScoreHud/Label"
 @onready var hearts_container: HBoxContainer = $"../CanvasLayer/Control3/HBoxContainer"
 @onready var coins_points: Label = $coins_points
+@onready var pause_menu: CanvasLayer = $"PauseMenu/CanvasLayer"
 
 func _ready():
 	update_score()
@@ -15,6 +16,11 @@ func _ready():
 	
 func _process(delta: float) -> void:
 	coins_points.text = "You've collected "+ str(coins_count) +" coins\nand scored "+ str(score) +" points"
+	if Input.is_action_just_pressed("pause"):
+		if get_tree().paused:
+			pause_menu.hide_menu()
+		else:
+			pause_menu.show_menu()
 
 func update_score():
 	score_hud.text = "Score: " + str(score)
