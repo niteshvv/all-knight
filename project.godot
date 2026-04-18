@@ -26,6 +26,7 @@ Music="*uid://36rwptsou1ci"
 BossFightMusic="*uid://bp7q7ycj3xdjv"
 VictoryMusic="*uid://li1qu4cifgxo"
 StartMusic="*uid://d4l73v74v218f"
+FinishMusic="*uid://cemxd7bpgcie8"
 
 [global_group]
 

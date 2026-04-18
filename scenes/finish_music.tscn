@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cemxd7bpgcie8"]
+
+[ext_resource type="AudioStream" uid="uid://bospy7hogyf55" path="res://assets/music/Complete.ogg" id="1_65pnh"]
+
+[node name="FinishMusic" type="AudioStreamPlayer" unique_id=1317563535]
+stream = ExtResource("1_65pnh")
+bus = &"SFX"
