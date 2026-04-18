@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://cbc1hf5xoyjj4"]
+
+[ext_resource type="Script" uid="uid://ddfawvhh4s125" path="res://scripts/lady.gd" id="1_rwerp"]
+[ext_resource type="Texture2D" uid="uid://d0jpbemof56lk" path="res://assets/sprites/camelot_ [version 1.0]/morganLeFay_.png" id="2_3ofl4"]
+[ext_resource type="PackedScene" uid="uid://dkr6hq7sie10u" path="res://scenes/interactable.tscn" id="3_dmsbv"]
+[ext_resource type="FontFile" uid="uid://dmlunufd5e5ci" path="res://assets/fonts/diffusion/ttf/diffusion-bold.ttf" id="4_hjtk8"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_62b7t"]
+atlas = ExtResource("2_3ofl4")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_reudx"]
+atlas = ExtResource("2_3ofl4")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ogi77"]
+atlas = ExtResource("2_3ofl4")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6qbmn"]
+atlas = ExtResource("2_3ofl4")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ggeg1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_62b7t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_reudx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ogi77")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6qbmn")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yue0j"]
+radius = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_abbc4"]
+bg_color = Color(18.892157, 18.892157, 18.892157, 0.70980394)
+border_blend = true
+
+[node name="Man" type="Area2D" unique_id=353091174]
+script = ExtResource("1_rwerp")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=951695937]
+sprite_frames = SubResource("SpriteFrames_ggeg1")
+autoplay = "default"
+frame_progress = 0.39369285
+
+[node name="Interactable" parent="." unique_id=1542258156 instance=ExtResource("3_dmsbv")]
+position = Vector2(0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=241349136]
+position = Vector2(0, 6)
+shape = SubResource("CircleShape2D_yue0j")
+disabled = true
+
+[node name="Label" type="Label" parent="." unique_id=681459845]
+visible = false
+offset_left = -27.0
+offset_top = -21.0
+offset_right = 27.0
+offset_bottom = -5.0
+theme_override_colors/font_color = Color(0.06684141, 0.06684141, 0.06684141, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_hjtk8")
+theme_override_font_sizes/font_size = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_abbc4")
+text = "Have you come to free the other knights?"
+horizontal_alignment = 1
+autowrap_mode = 2

@@ -76,6 +76,6 @@ theme_override_fonts/font = ExtResource("3_mhwf8")
 theme_override_font_sizes/font_size = 4
 theme_override_styles/normal = SubResource("StyleBoxFlat_abbc4")
 text = "Ooh a knight! 
-Good luck on your adventure!"
+I feared all were captured"
 horizontal_alignment = 1
 autowrap_mode = 2
