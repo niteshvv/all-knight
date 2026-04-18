@@ -42,6 +42,7 @@
 [ext_resource type="Script" uid="uid://ldylbjn288d8" path="res://scripts/lives_box.gd" id="38_7025r"]
 [ext_resource type="PackedScene" uid="uid://bfakuwyjdm28h" path="res://scenes/lives.tscn" id="39_m4url"]
 [ext_resource type="Script" uid="uid://cf5c54ek1yny0" path="res://scripts/canvas_off.gd" id="40_m4url"]
+[ext_resource type="Script" uid="uid://bgunj7irabe4w" path="res://scripts/exit.gd" id="43_05nbr"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("9_vtaks")
@@ -3301,4 +3302,14 @@ script = ExtResource("40_m4url")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasOff" unique_id=327049422]
 shape = SubResource("RectangleShape2D_8ool0")
 
+[node name="Exit" type="Area2D" parent="." unique_id=1947588120]
+position = Vector2(9849, -852)
+scale = Vector2(1.7600392, 13.2)
+collision_mask = 2
+script = ExtResource("43_05nbr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Exit" unique_id=721498513]
+shape = SubResource("RectangleShape2D_8ool0")
+
 [connection signal="body_entered" from="CanvasOff" to="CanvasOff" method="_on_body_entered"]
+[connection signal="body_entered" from="Exit" to="Exit" method="_on_body_entered"]
