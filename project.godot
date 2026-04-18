@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="All Knight"
-run/main_scene="uid://esv2wu16cb6w"
+run/main_scene="uid://dfski0k4y2n34"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
 
@@ -25,6 +25,7 @@ GlobalScript="*uid://drt2317sgdrjx"
 Music="*uid://36rwptsou1ci"
 BossFightMusic="*uid://bp7q7ycj3xdjv"
 VictoryMusic="*uid://li1qu4cifgxo"
+StartMusic="*uid://d4l73v74v218f"
 
 [global_group]
 

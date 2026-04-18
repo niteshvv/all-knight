@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://d4l73v74v218f"]
+
+[ext_resource type="AudioStream" uid="uid://blnhfo0gna032" path="res://assets/music/Action 5 (Loop).mp3" id="1_jwmn2"]
+
+[node name="StartMusic" type="AudioStreamPlayer" unique_id=27713535]
+stream = ExtResource("1_jwmn2")
+autoplay = true
+bus = &"Music"
