@@ -36,6 +36,8 @@ func _on_timer_timeout() -> void:
 	Engine.time_scale = 1
 	
 func killPlayer(player: Node2D):
-	if GlobalScript.checkpoint_pos != Vector2(-999,-999) && player != null:
+	if GlobalScript.checkpoint_pos != Vector2(-999,-999) && GlobalScript.lives > 0:
 		player.position = GlobalScript.checkpoint_pos
 		player._is_alive()
+	elif GlobalScript.lives <= 0:
+		game_manager.player_dead()

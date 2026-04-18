@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://s6lqpusvfebb" path="res://assets/sprites/fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/winter_.png" id="3_gee14"]
 [ext_resource type="Texture2D" uid="uid://dx2jgdt6ch1pf" path="res://assets/sprites/fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/dungeon_.png" id="4_0tnpc"]
 [ext_resource type="Texture2D" uid="uid://bv2cp0wn7j3ch" path="res://assets/sprites/fourSeasonsPlatformer_ [tileset, version 2.0]/objects_/world_tileset.png" id="4_ir15t"]
+[ext_resource type="PackedScene" uid="uid://mry1cfnf43c3" path="res://scenes/game_over.tscn" id="4_pr1ej"]
 [ext_resource type="Texture2D" uid="uid://cdblvdowse0r1" path="res://assets/sprites/LavaTile set.png" id="5_pl11u"]
 [ext_resource type="Texture2D" uid="uid://2g5ddbs5my5f" path="res://assets/sprites/fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/autumn_.png" id="5_vtaks"]
 [ext_resource type="Texture2D" uid="uid://w58vck367lnm" path="res://assets/sprites/fourSeasonsPlatformer_ [tileset, version 2.0]/background_/terrain_.png" id="6_0tnpc"]
@@ -2437,6 +2438,9 @@ and scored Y points"
 horizontal_alignment = 1
 
 [node name="PauseMenu" parent="GameManager" unique_id=511760919 instance=ExtResource("3_8ool0")]
+visible = false
+
+[node name="GameOver" parent="GameManager" unique_id=1069800139 instance=ExtResource("4_pr1ej")]
 visible = false
 
 [node name="TileMapLayer_background" type="TileMapLayer" parent="." unique_id=525200761]

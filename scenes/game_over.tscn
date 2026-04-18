@@ -1,42 +1,68 @@
 [gd_scene format=3 uid="uid://mry1cfnf43c3"]
 
+[ext_resource type="Script" uid="uid://cbpcij0rdnisq" path="res://scripts/game_over.gd" id="1_wqhvx"]
 [ext_resource type="FontFile" uid="uid://dl76m0lfjy0y8" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_racf3"]
+[ext_resource type="FontFile" uid="uid://dlx6t7w6cytep" path="res://assets/fonts/PixelOperator8.ttf" id="3_7m3ot"]
 
 [node name="GameOver" type="Node2D" unique_id=511760919]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=567066177]
 process_mode = 3
+script = ExtResource("1_wqhvx")
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1834833037]
 offset_right = 1152.0
 offset_bottom = 654.0
 color = Color(0, 0, 0, 0.78431374)
 
-[node name="PlayAgainButton" type="Button" parent="CanvasLayer" unique_id=393567198]
-offset_left = 456.0
-offset_top = 392.0
-offset_right = 680.0
-offset_bottom = 473.0
+[node name="RetryButton" type="Button" parent="CanvasLayer" unique_id=393567198]
+offset_left = 878.0
+offset_top = 533.0
+offset_right = 1102.0
+offset_bottom = 614.0
 theme_override_fonts/font = ExtResource("2_racf3")
 theme_override_font_sizes/font_size = 24
-text = "Play Again"
+text = "Retry"
 
 [node name="MainMenuButton" type="Button" parent="CanvasLayer" unique_id=547983464]
-offset_left = 461.0
-offset_top = 524.0
-offset_right = 673.0
-offset_bottom = 605.0
+offset_left = 41.0
+offset_top = 536.0
+offset_right = 253.0
+offset_bottom = 617.0
 theme_override_fonts/font = ExtResource("2_racf3")
 theme_override_font_sizes/font_size = 24
 text = "Main Menu"
 
-[node name="Label" type="Label" parent="CanvasLayer" unique_id=1747716600]
+[node name="GameOver_label" type="Label" parent="CanvasLayer" unique_id=1747716600]
 offset_left = 364.0
-offset_top = 53.0
+offset_top = 161.0
 offset_right = 778.0
-offset_bottom = 142.0
+offset_bottom = 250.0
 theme_override_fonts/font = ExtResource("2_racf3")
 theme_override_font_sizes/font_size = 48
 text = "GAME OVER"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="final_coins_label" type="Label" parent="CanvasLayer" unique_id=275479995]
+offset_left = 420.0
+offset_top = 426.0
+offset_right = 834.0
+offset_bottom = 515.0
+theme_override_fonts/font = ExtResource("3_7m3ot")
+theme_override_font_sizes/font_size = 32
+text = "Coins: "
+vertical_alignment = 1
+
+[node name="final_score_label" type="Label" parent="CanvasLayer" unique_id=895850823]
+offset_left = 420.0
+offset_top = 503.0
+offset_right = 834.0
+offset_bottom = 592.0
+theme_override_fonts/font = ExtResource("3_7m3ot")
+theme_override_font_sizes/font_size = 32
+text = "Score: "
+vertical_alignment = 1
+
+[connection signal="pressed" from="CanvasLayer/RetryButton" to="CanvasLayer" method="_on_retry_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/MainMenuButton" to="CanvasLayer" method="_on_main_menu_button_pressed"]

@@ -2,13 +2,13 @@ extends Node
 
 var coins_count = 0
 var score = 0
-var lives = 5
 
 @onready var coins_hud: Label = $"../CanvasLayer/Control/HBoxContainer/CoinsHud/Label"
 @onready var score_hud: Label = $"../CanvasLayer/Control2/HBoxContainer/ScoreHud/Label"
 @onready var hearts_container: HBoxContainer = $"../CanvasLayer/Control3/HBoxContainer"
 @onready var coins_points: Label = $coins_points
 @onready var pause_menu: CanvasLayer = $"PauseMenu/CanvasLayer"
+@onready var game_over: CanvasLayer = $"GameOver/CanvasLayer"
 
 func _ready():
 	update_score()
@@ -29,12 +29,15 @@ func update_coins():
 	coins_hud.text = str(coins_count)
 	
 func player_killed():
-	lives-=lives
+	GlobalScript.lives-=1
 	hearts_container.remove_heart()
 
 func add_life():
-	lives+=lives
+	GlobalScript.lives+=1
 	hearts_container.add_heart()
+
+func player_dead():
+	game_over.show_game_over()
 	
 func add_score(amount: int):
 	score += amount
@@ -44,6 +47,12 @@ func add_coins():
 	coins_count+=1
 	update_coins()
 	add_score(200)
+
+func get_coins():
+	return coins_count
+
+func get_score():
+	return score
 	
 func killed_enemy():
 	add_score(500)
