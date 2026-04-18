@@ -3334,8 +3334,13 @@ script = ExtResource("43_05nbr")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Exit" unique_id=721498513]
 shape = SubResource("RectangleShape2D_8ool0")
 
-[node name="Heart" parent="." unique_id=2136447606 instance=ExtResource("45_oaba0")]
+[node name="Hearts" type="Node" parent="." unique_id=1699790653]
+
+[node name="Heart" parent="Hearts" unique_id=2136447606 instance=ExtResource("45_oaba0")]
 position = Vector2(6264, -713)
+
+[node name="Heart2" parent="Hearts" unique_id=1404628902 instance=ExtResource("45_oaba0")]
+position = Vector2(7976, -679)
 
 [connection signal="body_entered" from="CanvasOff" to="CanvasOff" method="_on_body_entered"]
 [connection signal="body_entered" from="Exit" to="Exit" method="_on_body_entered"]
