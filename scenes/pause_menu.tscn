@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://darymy3w5p65t"]
+
+[node name="PauseMenu" type="Node2D" unique_id=511760919]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=567066177]

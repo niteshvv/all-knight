@@ -48,14 +48,14 @@ tile_set = SubResource("TileSet_wu84c")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=54430048]
 
-[node name="TextureRect" type="TextureRect" parent="." unique_id=1283986494]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1283986494]
 offset_left = 400.0
 offset_right = 700.00134
 offset_bottom = 454.0
 texture = ExtResource("1_l6cm7")
 expand_mode = 1
 
-[node name="StartButton" type="Button" parent="." unique_id=1578409224]
+[node name="StartButton" type="Button" parent="CanvasLayer" unique_id=1578409224]
 offset_left = 391.0
 offset_top = 485.0
 offset_right = 707.0
@@ -66,4 +66,4 @@ theme_override_font_sizes/font_size = 32
 text = "Start Game"
 flat = true
 
-[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/StartButton" to="." method="_on_start_button_pressed"]
