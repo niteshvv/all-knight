@@ -30,6 +30,10 @@ FinishMusic="*uid://cemxd7bpgcie8"
 GameOverSound="*uid://ci7mdf45xt6o"
 Strange="*uid://dvdmy6ty38qik"
 
+[display]
+
+window/stretch/mode="viewport"
+
 [global_group]
 
 Player=""
