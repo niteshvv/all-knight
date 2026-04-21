@@ -3,5 +3,9 @@ extends Area2D
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("Player"):
-		canvas_layer.visible = !canvas_layer.visible
+		canvas_layer.visible = false
 		
+
+func _on_body_exited(body: Node2D) -> void:
+	if body.is_in_group("Player"):
+		canvas_layer.visible = true
