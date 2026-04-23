@@ -12,6 +12,8 @@
 [ext_resource type="Texture2D" uid="uid://bdpajmqf2s62t" path="res://assets/sprites/Keys/Pressed/177.png" id="10_hlrdj"]
 [ext_resource type="Texture2D" uid="uid://cj10a5qu1b3g5" path="res://assets/sprites/Keys/Normal/1.png" id="11_kc8m0"]
 [ext_resource type="Texture2D" uid="uid://0lfn7movdpt4" path="res://assets/sprites/Keys/Pressed/27.png" id="12_xlgkt"]
+[ext_resource type="Script" uid="uid://cbbr4wvlcj3e0" path="res://scripts/toggle_touch.gd" id="13_j3oes"]
+[ext_resource type="FontFile" uid="uid://dl76m0lfjy0y8" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="13_pvbyl"]
 
 [node name="TouchControls" type="CanvasLayer" unique_id=716508826]
 
@@ -62,3 +64,17 @@ scale = Vector2(5, 5)
 texture_normal = ExtResource("11_kc8m0")
 texture_pressed = ExtResource("12_xlgkt")
 action = "pause"
+
+[node name="ToggleTouch" type="Button" parent="." unique_id=2126354579]
+offset_left = 959.0
+offset_top = 610.0
+offset_right = 1145.0
+offset_bottom = 641.0
+focus_mode = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("13_pvbyl")
+text = "Touch On/Off"
+flat = true
+script = ExtResource("13_j3oes")
+
+[connection signal="pressed" from="ToggleTouch" to="ToggleTouch" method="_on_pressed"]
