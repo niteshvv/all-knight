@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://cvr7ilgucvyof"]
+
+[ext_resource type="Texture2D" uid="uid://x7rrfpyrlsit" path="res://assets/sprites/Keys/Normal/243.png" id="1_tve8x"]
+[ext_resource type="Texture2D" uid="uid://b4gb2bbwt1mth" path="res://assets/sprites/Keys/Pressed/257.png" id="2_j3oes"]
+[ext_resource type="Texture2D" uid="uid://77bcbvamwjwk" path="res://assets/sprites/Keys/Normal/242.png" id="3_pvbyl"]
+[ext_resource type="Texture2D" uid="uid://cwrx5uvvuyp3i" path="res://assets/sprites/Keys/Pressed/256.png" id="4_4wpbc"]
+[ext_resource type="Texture2D" uid="uid://dn6pjefo1vkfv" path="res://assets/sprites/Keys/Normal/239.png" id="5_s570s"]
+[ext_resource type="Texture2D" uid="uid://cvf0226gq25s5" path="res://assets/sprites/Keys/Pressed/253.png" id="6_7qoim"]
+[ext_resource type="Texture2D" uid="uid://cta4fs2mpwbcv" path="res://assets/sprites/Keys/Normal/104.png" id="7_30w8l"]
+[ext_resource type="Texture2D" uid="uid://bek8j5jukqjf6" path="res://assets/sprites/Keys/Pressed/128.png" id="8_s5gem"]
+[ext_resource type="Texture2D" uid="uid://b5cmcbk4bicwq" path="res://assets/sprites/Keys/Normal/153.png" id="9_h0mma"]
+[ext_resource type="Texture2D" uid="uid://bdpajmqf2s62t" path="res://assets/sprites/Keys/Pressed/177.png" id="10_hlrdj"]
+[ext_resource type="Texture2D" uid="uid://cj10a5qu1b3g5" path="res://assets/sprites/Keys/Normal/1.png" id="11_kc8m0"]
+[ext_resource type="Texture2D" uid="uid://0lfn7movdpt4" path="res://assets/sprites/Keys/Pressed/27.png" id="12_xlgkt"]
+
+[node name="TouchControls" type="CanvasLayer" unique_id=716508826]
+
+[node name="Left" type="TouchScreenButton" parent="." unique_id=1646772779]
+modulate = Color(1, 1, 1, 0.78431374)
+position = Vector2(65, 436)
+scale = Vector2(7.5, 7.5)
+texture_normal = ExtResource("1_tve8x")
+texture_pressed = ExtResource("2_j3oes")
+action = "move_left"
+visibility_mode = 1
+
+[node name="Right" type="TouchScreenButton" parent="." unique_id=941199579]
+modulate = Color(1, 1, 1, 0.78431374)
+position = Vector2(199, 436)
+scale = Vector2(7.5, 7.5)
+texture_normal = ExtResource("3_pvbyl")
+texture_pressed = ExtResource("4_4wpbc")
+action = "move_right"
+visibility_mode = 1
+
+[node name="Space" type="TouchScreenButton" parent="." unique_id=1241635998]
+modulate = Color(1, 1, 1, 0.78431374)
+position = Vector2(376.00003, 504.00003)
+scale = Vector2(7.5, 7.5)
+texture_normal = ExtResource("5_s570s")
+texture_pressed = ExtResource("6_7qoim")
+action = "jump"
+visibility_mode = 1
+
+[node name="E" type="TouchScreenButton" parent="." unique_id=1587807252]
+modulate = Color(1, 1, 1, 0.78431374)
+position = Vector2(891, 411)
+scale = Vector2(7.5, 7.5)
+texture_normal = ExtResource("7_30w8l")
+texture_pressed = ExtResource("8_s5gem")
+action = "interact"
+visibility_mode = 1
+
+[node name="F" type="TouchScreenButton" parent="." unique_id=1465664499]
+modulate = Color(1, 1, 1, 0.78431374)
+position = Vector2(1011, 304.00003)
+scale = Vector2(7.5, 7.5)
+texture_normal = ExtResource("9_h0mma")
+texture_pressed = ExtResource("10_hlrdj")
+action = "sword"
+visibility_mode = 1
+
+[node name="Esc" type="TouchScreenButton" parent="." unique_id=839563444]
+modulate = Color(1, 1, 1, 0.78431374)
+position = Vector2(20, 60)
+scale = Vector2(5, 5)
+texture_normal = ExtResource("11_kc8m0")
+texture_pressed = ExtResource("12_xlgkt")
+action = "pause"
+visibility_mode = 1

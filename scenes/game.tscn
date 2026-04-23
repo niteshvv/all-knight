@@ -47,6 +47,7 @@
 [ext_resource type="PackedScene" uid="uid://vtxbpwqx3kgw" path="res://scenes/heart.tscn" id="45_oaba0"]
 [ext_resource type="PackedScene" uid="uid://cbc1hf5xoyjj4" path="res://scenes/man2.tscn" id="46_458eo"]
 [ext_resource type="PackedScene" uid="uid://dwcq7443m1ihc" path="res://scenes/wizard.tscn" id="47_h3rex"]
+[ext_resource type="PackedScene" uid="uid://cvr7ilgucvyof" path="res://scenes/touch_controls.tscn" id="48_fedci"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("9_vtaks")
@@ -3349,6 +3350,14 @@ position = Vector2(6112, -824)
 
 [node name="Heart2" parent="Hearts" unique_id=1404628902 instance=ExtResource("45_oaba0")]
 position = Vector2(7976, -679)
+
+[node name="Control" type="Control" parent="." unique_id=2042947486]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TouchControls" parent="Control" unique_id=716508826 instance=ExtResource("48_fedci")]
 
 [connection signal="body_entered" from="CanvasOff" to="CanvasOff" method="_on_body_entered"]
 [connection signal="body_exited" from="CanvasOff" to="CanvasOff" method="_on_body_exited"]
