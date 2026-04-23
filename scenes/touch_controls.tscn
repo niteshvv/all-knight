@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cvr7ilgucvyof"]
 
+[ext_resource type="Script" uid="uid://cbm4n8r7wqmp4" path="res://scripts/touch_controls.gd" id="1_4wpbc"]
 [ext_resource type="Texture2D" uid="uid://x7rrfpyrlsit" path="res://assets/sprites/Keys/Normal/243.png" id="1_tve8x"]
 [ext_resource type="Texture2D" uid="uid://b4gb2bbwt1mth" path="res://assets/sprites/Keys/Pressed/257.png" id="2_j3oes"]
 [ext_resource type="Texture2D" uid="uid://77bcbvamwjwk" path="res://assets/sprites/Keys/Normal/242.png" id="3_pvbyl"]
@@ -16,6 +17,8 @@
 [ext_resource type="FontFile" uid="uid://dl76m0lfjy0y8" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="13_pvbyl"]
 
 [node name="TouchControls" type="CanvasLayer" unique_id=716508826]
+visible = false
+script = ExtResource("1_4wpbc")
 
 [node name="Left" type="TouchScreenButton" parent="." unique_id=1646772779]
 modulate = Color(1, 1, 1, 0.5882353)
