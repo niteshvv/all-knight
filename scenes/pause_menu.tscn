@@ -18,27 +18,27 @@ color = Color(0, 0, 0, 0.78431374)
 
 [node name="ResumeButton" type="Button" parent="CanvasLayer" unique_id=1404942271]
 offset_left = 477.0
-offset_top = 209.0
+offset_top = 84.0
 offset_right = 644.0
-offset_bottom = 290.0
+offset_bottom = 165.0
 theme_override_fonts/font = ExtResource("1_myx47")
 theme_override_font_sizes/font_size = 24
 text = "Resume"
 
 [node name="RestartButton" type="Button" parent="CanvasLayer" unique_id=393567198]
 offset_left = 477.0
-offset_top = 392.0
+offset_top = 189.0
 offset_right = 647.0
-offset_bottom = 473.0
+offset_bottom = 270.0
 theme_override_fonts/font = ExtResource("1_myx47")
 theme_override_font_sizes/font_size = 24
 text = "Restart"
 
 [node name="MainMenuButton" type="Button" parent="CanvasLayer" unique_id=547983464]
 offset_left = 461.0
-offset_top = 524.0
+offset_top = 399.0
 offset_right = 673.0
-offset_bottom = 605.0
+offset_bottom = 480.0
 theme_override_fonts/font = ExtResource("1_myx47")
 theme_override_font_sizes/font_size = 24
 text = "Main Menu"

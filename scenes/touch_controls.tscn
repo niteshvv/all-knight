@@ -16,7 +16,7 @@
 [node name="TouchControls" type="CanvasLayer" unique_id=716508826]
 
 [node name="Left" type="TouchScreenButton" parent="." unique_id=1646772779]
-modulate = Color(1, 1, 1, 0.78431374)
+modulate = Color(1, 1, 1, 0.5882353)
 position = Vector2(65, 436)
 scale = Vector2(7.5, 7.5)
 texture_normal = ExtResource("1_tve8x")
@@ -24,7 +24,7 @@ texture_pressed = ExtResource("2_j3oes")
 action = "move_left"
 
 [node name="Right" type="TouchScreenButton" parent="." unique_id=941199579]
-modulate = Color(1, 1, 1, 0.78431374)
+modulate = Color(1, 1, 1, 0.5882353)
 position = Vector2(199, 436)
 scale = Vector2(7.5, 7.5)
 texture_normal = ExtResource("3_pvbyl")
@@ -32,7 +32,7 @@ texture_pressed = ExtResource("4_4wpbc")
 action = "move_right"
 
 [node name="Space" type="TouchScreenButton" parent="." unique_id=1241635998]
-modulate = Color(1, 1, 1, 0.78431374)
+modulate = Color(1, 1, 1, 0.5882353)
 position = Vector2(376.00003, 504.00003)
 scale = Vector2(7.5, 7.5)
 texture_normal = ExtResource("5_s570s")
@@ -40,7 +40,7 @@ texture_pressed = ExtResource("6_7qoim")
 action = "jump"
 
 [node name="E" type="TouchScreenButton" parent="." unique_id=1587807252]
-modulate = Color(1, 1, 1, 0.78431374)
+modulate = Color(1, 1, 1, 0.5882353)
 position = Vector2(891, 411)
 scale = Vector2(7.5, 7.5)
 texture_normal = ExtResource("7_30w8l")
@@ -48,7 +48,7 @@ texture_pressed = ExtResource("8_s5gem")
 action = "interact"
 
 [node name="F" type="TouchScreenButton" parent="." unique_id=1465664499]
-modulate = Color(1, 1, 1, 0.78431374)
+modulate = Color(1, 1, 1, 0.5882353)
 position = Vector2(1011, 304.00003)
 scale = Vector2(7.5, 7.5)
 texture_normal = ExtResource("9_h0mma")
@@ -56,7 +56,7 @@ texture_pressed = ExtResource("10_hlrdj")
 action = "sword"
 
 [node name="Esc" type="TouchScreenButton" parent="." unique_id=839563444]
-modulate = Color(1, 1, 1, 0.78431374)
+modulate = Color(1, 1, 1, 0.5882353)
 position = Vector2(20, 60)
 scale = Vector2(5, 5)
 texture_normal = ExtResource("11_kc8m0")
