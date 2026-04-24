@@ -3187,9 +3187,6 @@ position = Vector2(5176, -470)
 [node name="Coin65" parent="Coins" unique_id=2093246461 instance=ExtResource("34_js0lu")]
 position = Vector2(5192, -502)
 
-[node name="Coin66" parent="Coins" unique_id=53392931 instance=ExtResource("34_js0lu")]
-position = Vector2(5272, -582)
-
 [node name="Coin67" parent="Coins" unique_id=122100394 instance=ExtResource("34_js0lu")]
 position = Vector2(6232, -790)
 
@@ -3350,6 +3347,9 @@ position = Vector2(6112, -824)
 
 [node name="Heart2" parent="Hearts" unique_id=1404628902 instance=ExtResource("45_oaba0")]
 position = Vector2(7976, -679)
+
+[node name="Heart3" parent="Hearts" unique_id=203787009 instance=ExtResource("45_oaba0")]
+position = Vector2(5272, -584)
 
 [node name="Control" type="Control" parent="." unique_id=2042947486]
 layout_mode = 3
