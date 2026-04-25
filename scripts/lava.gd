@@ -9,4 +9,4 @@ func _ready() -> void:
 
 
 func _on_kill():
-	lava_label.text = "Maybe ride the dino?"
+	lava_label.text = "Fun Fact: People rode dinos\nbefore horses were invented"
