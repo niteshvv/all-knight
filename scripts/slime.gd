@@ -43,6 +43,7 @@ func killed():
 	lol_label.text = "Legendary!"
 	sorry_label.visible = false
 	spawn_coins()
+	SpawningCoins.play()
 	game_manager.killed_enemy()
 	animated_sprite.play("dead")
 	collision_shape.set_deferred("disabled", true)

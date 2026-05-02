@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dalkiem3uxn68"
+path="res://.godot/imported/Portcullis Gate.ogg-7f26410555f1bf6da5d95a38fcaea85a.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/Doors Gates and Chests/Portcullis Gate.ogg"
+dest_files=["res://.godot/imported/Portcullis Gate.ogg-7f26410555f1bf6da5d95a38fcaea85a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

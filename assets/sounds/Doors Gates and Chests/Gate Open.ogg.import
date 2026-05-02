@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b4ws48jwym7e1"
+path="res://.godot/imported/Gate Open.ogg-69f4ec2e2612135017e3c60f1ff72f76.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/Doors Gates and Chests/Gate Open.ogg"
+dest_files=["res://.godot/imported/Gate Open.ogg-69f4ec2e2612135017e3c60f1ff72f76.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

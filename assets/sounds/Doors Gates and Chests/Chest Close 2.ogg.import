@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c62alutldjmfm"
+path="res://.godot/imported/Chest Close 2.ogg-de009a304c200f6876c35cab8e9ce91d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/Doors Gates and Chests/Chest Close 2.ogg"
+dest_files=["res://.godot/imported/Chest Close 2.ogg-de009a304c200f6876c35cab8e9ce91d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

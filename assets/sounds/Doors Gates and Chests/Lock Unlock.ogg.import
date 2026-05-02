@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dqacvaq2mch75"
+path="res://.godot/imported/Lock Unlock.ogg-10a4b8df92bb4bc0365918687f8a4733.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/Doors Gates and Chests/Lock Unlock.ogg"
+dest_files=["res://.godot/imported/Lock Unlock.ogg-10a4b8df92bb4bc0365918687f8a4733.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

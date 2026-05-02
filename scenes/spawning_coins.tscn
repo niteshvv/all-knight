@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bn5wsda4vbjte"]
+
+[ext_resource type="AudioStream" uid="uid://b4ws48jwym7e1" path="res://assets/sounds/Doors Gates and Chests/Gate Open.ogg" id="1_08fwx"]
+
+[node name="SpawningCoins" type="AudioStreamPlayer" unique_id=1731737201]
+stream = ExtResource("1_08fwx")
+bus = &"SFX"
