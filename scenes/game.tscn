@@ -3262,6 +3262,64 @@ position = Vector2(7384, -470)
 [node name="Coin91" parent="Coins" unique_id=1494156128 instance=ExtResource("34_js0lu")]
 position = Vector2(7400, -470)
 
+[node name="SpawnCoin" type="Node" parent="." unique_id=1895393866]
+
+[node name="SpawnCoin" parent="SpawnCoin" unique_id=1131113985 instance=ExtResource("34_js0lu")]
+visible = false
+position = Vector2(1368, -166)
+
+[node name="SpawnCoin2" parent="SpawnCoin" unique_id=1789320242 instance=ExtResource("34_js0lu")]
+visible = false
+position = Vector2(1384, -166)
+
+[node name="SpawnCoin3" parent="SpawnCoin" unique_id=1725269088 instance=ExtResource("34_js0lu")]
+visible = false
+position = Vector2(1400, -166)
+
+[node name="SpawnCoin4" parent="SpawnCoin" unique_id=1344566015 instance=ExtResource("34_js0lu")]
+visible = false
+position = Vector2(1416, -166)
+
+[node name="SpawnCoin5" parent="SpawnCoin" unique_id=569228391 instance=ExtResource("34_js0lu")]
+visible = false
+position = Vector2(1576, -166)
+
+[node name="SpawnCoin6" parent="SpawnCoin" unique_id=376216300 instance=ExtResource("34_js0lu")]
+visible = false
+position = Vector2(1592, -166)
+
+[node name="SpawnCoin7" parent="SpawnCoin" unique_id=1481301778 instance=ExtResource("34_js0lu")]
+visible = false
+position = Vector2(1432, -150)
+
+[node name="SpawnCoin8" parent="SpawnCoin" unique_id=19157166 instance=ExtResource("34_js0lu")]
+visible = false
+position = Vector2(1560, -150)
+
+[node name="SpawnCoin9" parent="SpawnCoin" unique_id=1023317894 instance=ExtResource("34_js0lu")]
+visible = false
+position = Vector2(1608, -182)
+
+[node name="SpawnCoin10" parent="SpawnCoin" unique_id=924276452 instance=ExtResource("34_js0lu")]
+visible = false
+position = Vector2(1624, -198)
+
+[node name="SpawnCoin11" parent="SpawnCoin" unique_id=1685192647 instance=ExtResource("34_js0lu")]
+visible = false
+position = Vector2(1640, -198)
+
+[node name="SpawnCoin12" parent="SpawnCoin" unique_id=1173376267 instance=ExtResource("34_js0lu")]
+visible = false
+position = Vector2(1656, -214)
+
+[node name="SpawnCoin13" parent="SpawnCoin" unique_id=327517756 instance=ExtResource("34_js0lu")]
+visible = false
+position = Vector2(1672, -214)
+
+[node name="SpawnCoin14" parent="SpawnCoin" unique_id=1830355651 instance=ExtResource("34_js0lu")]
+visible = false
+position = Vector2(1688, -214)
+
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1714548121]
 
 [node name="Control" type="Control" parent="CanvasLayer" unique_id=1594952771]

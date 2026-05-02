@@ -12,12 +12,14 @@ var kill_count = 0
 @onready var killzone: Area2D = $Killzone
 @onready var game_manager: Node = %GameManager
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
+@onready var spawn_coin: Array = $"../SpawnCoin".get_children()
 
 var is_dead = false
 var can_die = true
 
 func _ready() -> void:
 	killzone.killed_by_slime.connect(_on_kill)
+	disable_coins()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -40,6 +42,7 @@ func killed():
 	can_die = false
 	lol_label.text = "Legendary!"
 	sorry_label.visible = false
+	spawn_coins()
 	game_manager.killed_enemy()
 	animated_sprite.play("dead")
 	collision_shape.set_deferred("disabled", true)
@@ -57,3 +60,15 @@ func _on_kill():
 		game_manager.add_life()
 	elif kill_count > 1:
 		sorry_label.text = "That one's not on me.\nBye bye life"
+
+func disable_coins():
+	for coin in spawn_coin:
+		coin.visible = false
+		coin.monitoring = false
+		coin.get_node("CollisionShape2D").set_deferred("disabled", true)
+
+func spawn_coins():
+	for coin in spawn_coin:
+		coin.visible = true
+		coin.monitoring = true
+		coin.get_node("CollisionShape2D").set_deferred("disabled", false)
