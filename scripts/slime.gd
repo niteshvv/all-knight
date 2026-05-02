@@ -3,6 +3,7 @@ extends Node2D
 const SPEED = 60
 var direction = 1
 var kill_count = 0
+
 @onready var raycast_right: RayCast2D = $RayCast2DRight
 @onready var raycast_left: RayCast2D = $RayCast2DLeft
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
@@ -10,6 +11,10 @@ var kill_count = 0
 @onready var sorry_label: Label = $"../Label/sorry_label"
 @onready var killzone: Area2D = $Killzone
 @onready var game_manager: Node = %GameManager
+@onready var collision_shape: CollisionShape2D = $CollisionShape2D
+
+var is_dead = false
+var can_die = true
 
 func _ready() -> void:
 	killzone.killed_by_slime.connect(_on_kill)
@@ -26,6 +31,15 @@ func _process(delta: float) -> void:
 		direction = 1
 		animated_sprite.flip_h = false
 		
+func killed():
+	is_dead = true
+	can_die = false
+	game_manager.killed_enemy()
+	animated_sprite.play("dead")
+	collision_shape.set_deferred("disabled", true)
+	killzone.set_deferred("monitoring", false)
+	killzone.set_deferred("monitorable", false)
+
 func _on_kill():
 	kill_count += 1
 	lol_label.text = "lol, you don't have a sword yet"

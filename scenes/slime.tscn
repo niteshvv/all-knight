@@ -4,6 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://bgbtlrw7uefyr" path="res://assets/sprites/Sprites [Enemies]/slime_purple.png" id="2_pjw23"]
 [ext_resource type="PackedScene" uid="uid://wr8l1h8ft48f" path="res://scenes/killzone.tscn" id="3_2npkn"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n6pvg"]
+size = Vector2(8, 10)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_fd6lc"]
 atlas = ExtResource("2_pjw23")
 region = Rect2(0, 24, 24, 24)
@@ -43,8 +46,12 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2xjuo"]
 size = Vector2(8, 11)
 
-[node name="Slime" type="Node2D" unique_id=126127974]
+[node name="Slime" type="CharacterBody2D" unique_id=135201950 groups=["Attackable"]]
 script = ExtResource("1_n6pvg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=187732281]
+position = Vector2(0, 5)
+shape = SubResource("RectangleShape2D_n6pvg")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1565909714]
 sprite_frames = SubResource("SpriteFrames_vnioy")
