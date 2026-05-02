@@ -38,6 +38,8 @@ func _process(delta: float) -> void:
 func killed():
 	is_dead = true
 	can_die = false
+	lol_label.text = "Legendary!"
+	sorry_label.visible = false
 	game_manager.killed_enemy()
 	animated_sprite.play("dead")
 	collision_shape.set_deferred("disabled", true)
