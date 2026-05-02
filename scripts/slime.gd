@@ -21,6 +21,10 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	
+	if is_dead:
+		return
+	
 	position.x += SPEED * direction * delta
 	
 	if raycast_right.is_colliding():
@@ -39,6 +43,9 @@ func killed():
 	collision_shape.set_deferred("disabled", true)
 	killzone.set_deferred("monitoring", false)
 	killzone.set_deferred("monitorable", false)
+
+func _can_die():
+	return can_die
 
 func _on_kill():
 	kill_count += 1
