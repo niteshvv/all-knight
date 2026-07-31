@@ -199,10 +199,10 @@ texture = ExtResource("1_l6cm7")
 expand_mode = 1
 
 [node name="StartButton" type="Button" parent="CanvasLayer" unique_id=1578409224]
-offset_left = 391.0
-offset_top = 485.0
-offset_right = 707.0
-offset_bottom = 557.0
+offset_left = 1.0
+offset_top = 466.0
+offset_right = 1150.0
+offset_bottom = 584.0
 theme_override_colors/font_color = Color(0.1254902, 0.14509805, 0.15686275, 1)
 theme_override_fonts/font = ExtResource("3_bqqt6")
 theme_override_font_sizes/font_size = 32
@@ -210,10 +210,10 @@ text = "Start Game"
 flat = true
 
 [node name="ExitButton" type="Button" parent="CanvasLayer" unique_id=96476827]
-offset_left = 391.0
-offset_top = 586.0
-offset_right = 707.0
-offset_bottom = 658.0
+offset_left = 1.0
+offset_top = 592.0
+offset_right = 1150.0
+offset_bottom = 650.0
 theme_override_colors/font_color = Color(0.1254902, 0.14509805, 0.15686275, 1)
 theme_override_fonts/font = ExtResource("3_bqqt6")
 theme_override_font_sizes/font_size = 24
