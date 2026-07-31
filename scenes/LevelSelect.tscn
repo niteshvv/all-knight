@@ -63,6 +63,7 @@ text = "Level 1"
 flat = true
 
 [node name="Level2_Button" type="Button" parent="CanvasLayer" unique_id=1172607563]
+visible = false
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
