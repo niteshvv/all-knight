@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bt3t72j8pkr0v"]
+
+[ext_resource type="AudioStream" uid="uid://bse1jxtmtunov" path="res://assets/music/Light Ambient 4 (Loop).mp3" id="1_hjj21"]
+
+[node name="LevelSelectMusic" type="AudioStreamPlayer" unique_id=1332267240]
+stream = ExtResource("1_hjj21")
+bus = &"Music"

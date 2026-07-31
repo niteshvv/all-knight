@@ -30,6 +30,7 @@ FinishMusic="*uid://cemxd7bpgcie8"
 GameOverSound="*uid://ci7mdf45xt6o"
 Strange="*uid://dvdmy6ty38qik"
 SpawningCoins="*uid://bn5wsda4vbjte"
+LevelSelectMusic="*uid://bt3t72j8pkr0v"
 
 [display]
 
