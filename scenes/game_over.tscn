@@ -7,6 +7,7 @@
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=567066177]
 process_mode = 3
+visible = false
 script = ExtResource("1_wqhvx")
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1834833037]

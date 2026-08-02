@@ -7,6 +7,7 @@
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=567066177 node_paths=PackedStringArray("resume_button", "restart_button")]
 process_mode = 3
+visible = false
 script = ExtResource("1_kukqi")
 resume_button = NodePath("ResumeButton")
 restart_button = NodePath("RestartButton")

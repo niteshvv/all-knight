@@ -3321,6 +3321,7 @@ visible = false
 position = Vector2(1688, -214)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1714548121]
+visible = false
 
 [node name="Control" type="Control" parent="CanvasLayer" unique_id=1594952771]
 layout_mode = 3
