@@ -1,6 +1,6 @@
 extends Node
 
-var save_path = "user://savegame_test.json"
+var save_path = "user://savegame_test1.json"
 var level = 1
 var data = {
 	}
