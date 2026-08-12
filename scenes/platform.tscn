@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://jim6ihfe2vm1" path="res://assets/sprites/fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/summer_.png" id="1_ba0x2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nlgqw"]
-size = Vector2(28, 8)
+size = Vector2(32, 8)
 
 [node name="Platform" type="AnimatableBody2D" unique_id=1316084414]
 z_index = 1
