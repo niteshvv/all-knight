@@ -2750,6 +2750,21 @@ position = Vector2(110, -97)
 libraries/ = SubResource("AnimationLibrary_lv1ek")
 autoplay = &"new_animation"
 
+[node name="Platform" parent="Platform" unique_id=1460404649 instance=ExtResource("20_30fb6")]
+position = Vector2(-362, -316)
+
+[node name="Platform3" parent="Platform" unique_id=1050739147 instance=ExtResource("20_30fb6")]
+position = Vector2(-288, -348)
+
+[node name="Platform4" parent="Platform" unique_id=1492008369 instance=ExtResource("20_30fb6")]
+position = Vector2(-221, -389)
+
+[node name="Platform5" parent="Platform" unique_id=1872814363 instance=ExtResource("20_30fb6")]
+position = Vector2(-287, -423)
+
+[node name="Platform6" parent="Platform" unique_id=704146540 instance=ExtResource("20_30fb6")]
+position = Vector2(-359, -445)
+
 [node name="Label" type="Node" parent="." unique_id=522394225]
 
 [node name="Label" type="Label" parent="Label" unique_id=2006756648]
@@ -2771,7 +2786,7 @@ offset_bottom = -402.0
 theme_override_colors/font_color = Color(0.9411765, 0.45882353, 0.03137255, 1)
 theme_override_fonts/font = ExtResource("2_yuxxq")
 theme_override_font_sizes/font_size = 8
-text = "Feels warm here"
+text = "Phew.. Hot weather"
 horizontal_alignment = 1
 
 [node name="Label3" type="Label" parent="Label" unique_id=1173736175]
@@ -2787,10 +2802,10 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Label4" type="Label" parent="Label" unique_id=18168378]
-offset_left = -463.0
-offset_top = -559.0
-offset_right = -334.0
-offset_bottom = -536.0
+offset_left = -120.0
+offset_top = -671.0
+offset_right = 9.0
+offset_bottom = -648.0
 theme_override_colors/font_color = Color(0.12941177, 0.2901961, 0.654902, 1)
 theme_override_fonts/font = ExtResource("2_yuxxq")
 theme_override_font_sizes/font_size = 8
@@ -2798,10 +2813,10 @@ text = "Press 'E' to interact"
 horizontal_alignment = 1
 
 [node name="Label5" type="Label" parent="Label" unique_id=431780607]
-offset_left = -344.0
-offset_top = -604.0
-offset_right = -200.0
-offset_bottom = -581.0
+offset_left = -1.0
+offset_top = -716.0
+offset_right = 143.0
+offset_bottom = -693.0
 theme_override_colors/font_color = Color(0.12941177, 0.2901961, 0.654902, 1)
 theme_override_fonts/font = ExtResource("2_yuxxq")
 theme_override_font_sizes/font_size = 8
@@ -2810,10 +2825,10 @@ You're on your own now"
 horizontal_alignment = 1
 
 [node name="Label6" type="Label" parent="Label" unique_id=2066080524]
-offset_left = -313.0
-offset_top = -519.0
-offset_right = -169.0
-offset_bottom = -496.0
+offset_left = 30.0
+offset_top = -631.0
+offset_right = 174.0
+offset_bottom = -608.0
 theme_override_colors/font_color = Color(0.12941177, 0.2901961, 0.654902, 1)
 theme_override_fonts/font = ExtResource("2_yuxxq")
 theme_override_font_sizes/font_size = 8
