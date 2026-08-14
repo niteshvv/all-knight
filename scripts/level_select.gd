@@ -15,10 +15,12 @@ func _ready() -> void:
 
 func _on_level_1_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/game.tscn")
+	GlobalScript.current_level = 1
 	LevelSelectMusic.stop()
 	Music.play()
 
 
 func _on_level_2_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/level2.tscn")
+	GlobalScript.current_level = 2
 	LevelSelectMusic.stop()

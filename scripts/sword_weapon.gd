@@ -15,6 +15,8 @@ func _ready() -> void:
 	visible = false
 	collision_shape.disabled = true
 	player.sword_equipped.connect(_sword_on)
+	if GlobalScript.current_level > 1:
+		have_sword = true
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
