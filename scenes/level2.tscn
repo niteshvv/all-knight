@@ -48,6 +48,7 @@
 [ext_resource type="Script" uid="uid://bgunj7irabe4w" path="res://scripts/exit.gd" id="46_agyco"]
 [ext_resource type="PackedScene" uid="uid://vtxbpwqx3kgw" path="res://scenes/heart.tscn" id="47_d741w"]
 [ext_resource type="PackedScene" uid="uid://cvr7ilgucvyof" path="res://scenes/touch_controls.tscn" id="48_bbkaf"]
+[ext_resource type="PackedScene" uid="uid://bre1qbxppwccf" path="res://scenes/float_zone.tscn" id="49_yuxxq"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("5_ri7w7")
@@ -2631,6 +2632,9 @@ size = Vector2(7133.249, 14.31818)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8ool0"]
 size = Vector2(159.99658, 3.636364)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v4jxo"]
+size = Vector2(252, 17)
+
 [node name="Game" type="Node2D" unique_id=164989430]
 
 [node name="GameManager" type="Node" parent="." unique_id=534077092]
@@ -3570,6 +3574,14 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="TouchControls" parent="Control" unique_id=716508826 instance=ExtResource("48_bbkaf")]
+
+[node name="FloatZone" parent="." unique_id=1018297730 instance=ExtResource("49_yuxxq")]
+position = Vector2(-338, -561)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FloatZone" unique_id=412905471]
+position = Vector2(66, -6.5)
+shape = SubResource("RectangleShape2D_v4jxo")
 
 [connection signal="body_entered" from="CanvasOff" to="CanvasOff" method="_on_body_entered"]
 [connection signal="body_exited" from="CanvasOff" to="CanvasOff" method="_on_body_exited"]

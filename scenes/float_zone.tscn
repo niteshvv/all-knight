@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bre1qbxppwccf"]
+
+[ext_resource type="Script" uid="uid://doaaellcvs5fv" path="res://scripts/float_zone.gd" id="1_442m6"]
+
+[node name="FloatZone" type="Area2D" unique_id=1018297730]
+script = ExtResource("1_442m6")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
