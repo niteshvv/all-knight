@@ -2633,7 +2633,7 @@ size = Vector2(7133.249, 14.31818)
 size = Vector2(159.99658, 3.636364)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v4jxo"]
-size = Vector2(252, 17)
+size = Vector2(252, 21)
 
 [node name="Game" type="Node2D" unique_id=164989430]
 
@@ -2675,7 +2675,7 @@ tile_set = SubResource("TileSet_lv1ek")
 
 [node name="Player" parent="." unique_id=1775269958 instance=ExtResource("18_8x6ip")]
 z_index = 2
-position = Vector2(107, -406)
+position = Vector2(-431, -607)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1631209157]
 zoom = Vector2(4, 4)
@@ -3580,7 +3580,7 @@ position = Vector2(-338, -561)
 collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="FloatZone" unique_id=412905471]
-position = Vector2(66, -6.5)
+position = Vector2(66, -8.5)
 shape = SubResource("RectangleShape2D_v4jxo")
 
 [connection signal="body_entered" from="CanvasOff" to="CanvasOff" method="_on_body_entered"]
