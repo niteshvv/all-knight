@@ -49,6 +49,7 @@
 [ext_resource type="PackedScene" uid="uid://vtxbpwqx3kgw" path="res://scenes/heart.tscn" id="47_d741w"]
 [ext_resource type="PackedScene" uid="uid://cvr7ilgucvyof" path="res://scenes/touch_controls.tscn" id="48_bbkaf"]
 [ext_resource type="PackedScene" uid="uid://bre1qbxppwccf" path="res://scenes/float_zone.tscn" id="49_yuxxq"]
+[ext_resource type="PackedScene" uid="uid://d3hsk2yimhb0l" path="res://scenes/water_jump_zone.tscn" id="50_v4jxo"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("5_ri7w7")
@@ -2567,6 +2568,9 @@ size = Vector2(159.99658, 3.636364)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v4jxo"]
 size = Vector2(256, 36)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lv1ek"]
+size = Vector2(10, 20)
+
 [node name="Game" type="Node2D" unique_id=164989430]
 
 [node name="GameManager" type="Node" parent="." unique_id=534077092]
@@ -3529,6 +3533,22 @@ collision_mask = 2
 [node name="CollisionShape2D" type="CollisionShape2D" parent="FloatZone" unique_id=412905471]
 position = Vector2(66, -1)
 shape = SubResource("RectangleShape2D_v4jxo")
+
+[node name="WaterJumpZone" parent="." unique_id=279373295 instance=ExtResource("50_v4jxo")]
+position = Vector2(-176, -572)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WaterJumpZone" unique_id=1085058841]
+position = Vector2(27, 3)
+shape = SubResource("RectangleShape2D_lv1ek")
+
+[node name="WaterJumpZone2" parent="." unique_id=1387618953 instance=ExtResource("50_v4jxo")]
+position = Vector2(-396, -572)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WaterJumpZone2" unique_id=2073854517]
+position = Vector2(1, 3)
+shape = SubResource("RectangleShape2D_lv1ek")
 
 [connection signal="body_entered" from="CanvasOff" to="CanvasOff" method="_on_body_entered"]
 [connection signal="body_exited" from="CanvasOff" to="CanvasOff" method="_on_body_exited"]

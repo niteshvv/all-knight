@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://d3hsk2yimhb0l"]
+
+[ext_resource type="Script" uid="uid://b40hru845h4fd" path="res://scripts/water_jump_zone.gd" id="1_pc6ix"]
+
+[node name="WaterJumpZone" type="Area2D" unique_id=1018297730]
+script = ExtResource("1_pc6ix")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

@@ -16,6 +16,7 @@ const WATER_JUMP_VELOCITY = -200.0
 var is_dead = false
 var can_die = true
 var in_water = false
+var jump_in_water = false
 
 signal sword_equipped
 
@@ -31,8 +32,8 @@ func _physics_process(delta: float) -> void:
 		
 
 	# Handle jump.
-	if Input.is_action_just_pressed("jump") and (is_on_floor() or in_water):
-		if in_water:
+	if Input.is_action_just_pressed("jump") and (is_on_floor() or jump_in_water):
+		if jump_in_water:
 			velocity.y = WATER_JUMP_VELOCITY
 			in_water = false
 		else:
@@ -96,3 +97,9 @@ func _is_in_water():
 
 func _is_not_in_water():
 	in_water = false
+
+func _can_jump_in_water():
+	jump_in_water = true
+
+func _cant_jump_in_water():
+	jump_in_water = false
