@@ -25,8 +25,8 @@ func _physics_process(delta: float) -> void:
 	if not is_on_floor() and not in_water:
 		velocity += get_gravity() * delta
 	elif in_water:
-		var floating_force = sin(Time.get_ticks_msec() / 1000.0 * 5.0)
-		velocity.y = -floating_force * 10
+		var floating_force = sin(Time.get_ticks_msec() / 1000.0 * 7.5)
+		velocity.y = -floating_force * 7.5
 		
 
 	# Handle jump.
