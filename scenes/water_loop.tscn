@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dkyiq2yo3lnji"]
+
+[ext_resource type="AudioStream" uid="uid://cob1if71pup58" path="res://assets/sounds/Water Sounds/River Stream Loop.ogg" id="1_reytl"]
+
+[node name="WaterLoop" type="AudioStreamPlayer" unique_id=1036012299]
+stream = ExtResource("1_reytl")
+bus = &"SFX"

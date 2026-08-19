@@ -32,6 +32,8 @@ Strange="*uid://dvdmy6ty38qik"
 SpawningCoins="*uid://bn5wsda4vbjte"
 LevelSelectMusic="*uid://bt3t72j8pkr0v"
 SaveManager="*uid://rcu5pgqgagws"
+WaterLoop="*uid://dkyiq2yo3lnji"
+InWater="*uid://lefbqcbsfumm"
 
 [display]
 

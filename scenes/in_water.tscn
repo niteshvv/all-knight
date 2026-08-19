@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://lefbqcbsfumm"]
+
+[ext_resource type="AudioStream" uid="uid://bcjp5sbm17o0g" path="res://assets/sounds/Water Sounds/14_Step_water_02.wav" id="1_wxbeg"]
+
+[node name="InWater" type="AudioStreamPlayer" unique_id=370323278]
+stream = ExtResource("1_wxbeg")
+bus = &"SFX"
