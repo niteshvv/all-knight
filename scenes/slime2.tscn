@@ -100,7 +100,7 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2xjuo"]
 size = Vector2(8, 11)
 
-[node name="Slime" type="CharacterBody2D" unique_id=135201950 groups=["Attackable"]]
+[node name="Slime2" type="CharacterBody2D" unique_id=135201950 groups=["Attackable"]]
 script = ExtResource("1_ewmr1")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=187732281]
