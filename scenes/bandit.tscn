@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://4winx0tgxxel"]
+
+[ext_resource type="Script" uid="uid://pwspkewht7wx" path="res://scripts/enemy.gd" id="1_rkhdv"]
+[ext_resource type="Texture2D" uid="uid://cqpj6jvy8q3kd" path="res://assets/sprites/desertSprites_ [version 1.0]/bandit_.png" id="2_rkhdv"]
+[ext_resource type="PackedScene" uid="uid://wr8l1h8ft48f" path="res://scenes/killzone.tscn" id="3_r1qhc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ra3w"]
+size = Vector2(6, 11)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5mrb3"]
+atlas = ExtResource("2_rkhdv")
+region = Rect2(0, 256, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r1qhc"]
+atlas = ExtResource("2_rkhdv")
+region = Rect2(32, 256, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h7nmy"]
+atlas = ExtResource("2_rkhdv")
+region = Rect2(64, 256, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t6vea"]
+atlas = ExtResource("2_rkhdv")
+region = Rect2(96, 256, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2xaei"]
+atlas = ExtResource("2_rkhdv")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_en7xe"]
+atlas = ExtResource("2_rkhdv")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5w5lp"]
+atlas = ExtResource("2_rkhdv")
+region = Rect2(64, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ivkpt"]
+atlas = ExtResource("2_rkhdv")
+region = Rect2(96, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ibk47"]
+atlas = ExtResource("2_rkhdv")
+region = Rect2(128, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kfaa0"]
+atlas = ExtResource("2_rkhdv")
+region = Rect2(160, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_op07u"]
+atlas = ExtResource("2_rkhdv")
+region = Rect2(192, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ivoyf"]
+atlas = ExtResource("2_rkhdv")
+region = Rect2(224, 64, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vnioy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5mrb3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r1qhc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h7nmy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t6vea")
+}],
+"loop": false,
+"name": &"dead",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2xaei")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_en7xe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5w5lp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ivkpt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ibk47")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kfaa0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_op07u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ivoyf")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2xjuo"]
+size = Vector2(10, 13)
+
+[node name="Bandit" type="CharacterBody2D" unique_id=280424785 groups=["Attackable"]]
+script = ExtResource("1_rkhdv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=961133123]
+position = Vector2(0, 4.5)
+shape = SubResource("RectangleShape2D_4ra3w")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1565909714]
+sprite_frames = SubResource("SpriteFrames_vnioy")
+autoplay = "default"
+frame = 7
+frame_progress = 0.27432805
+
+[node name="Killzone" parent="." unique_id=1311405404 instance=ExtResource("3_r1qhc")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1558516935]
+position = Vector2(0, 4.5)
+shape = SubResource("RectangleShape2D_2xjuo")
+
+[node name="RayCast2DRight" type="RayCast2D" parent="." unique_id=264636662]
+position = Vector2(0, 9)
+target_position = Vector2(5, 0)
+
+[node name="RayCast2DLeft" type="RayCast2D" parent="." unique_id=1504352657]
+position = Vector2(0, 9)
+target_position = Vector2(-5, 0)
