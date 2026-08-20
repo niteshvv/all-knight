@@ -4,4 +4,4 @@
 
 [node name="WaterLoop" type="AudioStreamPlayer" unique_id=1036012299]
 stream = ExtResource("1_reytl")
-bus = &"SFX"
+bus = &"Music"

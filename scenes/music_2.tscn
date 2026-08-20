@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bbt3jctfl2dvb"]
+
+[ext_resource type="AudioStream" uid="uid://4vdaqx71fpeu" path="res://assets/music/Week 1 - Retro Lounge UNUSED ALT.ogg" id="1_b3cln"]
+
+[node name="Music2" type="AudioStreamPlayer" unique_id=651119870]
+stream = ExtResource("1_b3cln")
+bus = &"Music"

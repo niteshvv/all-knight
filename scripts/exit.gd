@@ -6,7 +6,9 @@ func _on_body_entered(body: Node2D) -> void:
 		GlobalScript.level = 2
 		GlobalScript.current_level = 2
 		SaveManager.save_game()
+		Music.stop()
 		FinishMusic.play()
 		await FinishMusic.finished
 		#goto level2
 		get_tree().change_scene_to_file("res://scenes/level2.tscn")
+		Music2.play()
